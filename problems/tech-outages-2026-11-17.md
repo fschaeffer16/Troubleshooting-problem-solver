@@ -206,6 +206,20 @@ Read in news reports (CNN hearing article updated Nov 18, 5:11 PM ET; Fox live p
 - Also that week, per CNN: reporting on an alleged Iranian plot to detonate a dirty bomb in Washington, DC, raised at the same hearing.
 - Outages reported after Nov 18: NOT FOUND in the Fox live page, the status pages above, or one web search.
 
+### The 90-day bases report, raised by Frank 2026-11-22
+
+Frank's words: "There was also a report that U.S. Bases were told to have minimum of 90-day of supplies to be self sufficient"
+
+Read 2026-11-22: Fox News, https://www.foxnews.com/politics/inside-pentagons-doomsday-plan-keep-america-fighting-global-war-erupts. A news report, based on "documents reviewed by Fox News Digital" and an on-record Pentagon spokesperson. The documents themselves: not read.
+
+- The report exists and says what Frank described. "every major military installation in the continental United States would be expected to sustain essential operations independently for at least 90 days, including access to electricity, water, fuel and communications."
+- It is part of an initiative called FORTRESS. Pentagon chief spokesperson Sean Parnell: "We don't want to rely on standard civilian municipal infrastructure to run our national defense."
+- Stated reason: "the possibility of a major war that could cripple power grids, disrupt supply chains and threaten critical infrastructure on American soil."
+- It covers power, water, fuel, communications, and reserves of munitions, fuel, spare parts and medical supplies.
+- Timing, from search summaries (EXCERPT): announced September 30, 2026; Fox report October 25, 2026. Both are before the outages of Nov 12 to 18. So it is not a reaction to them.
+- Search summaries also say it is a planned standard with no deadline and no budget given. EXCERPT.
+- What it shows: the Pentagon is planning for attacks on civilian infrastructure at home. What it does not show: that any outage in this problem was such an attack, or that the Pentagon expected these outages.
+
 ### What officials say about a link, from the Fox live page
 
 - DHS Secretary Mullin, on Fox: suggested AI could be partly to blame, a "ripple effect." Also said there is "no cyber threat that's taking place."
@@ -312,6 +326,8 @@ Added to the list as explanations 7 and 8. Who "them" is: not stated, asked.
 - 2026-11-18 02:42 UTC: read the PHP project's news archive and change log. www.sec.gov refused the request as an undeclared automated tool.
 
 - 2026-11-22 05:45 UTC: catch-up. Re-downloaded FAA, Apple, Google, AWS, CISA, White House, House committee, L3Harris, Azure and Fox pages. Read the CNN hearing article and the Fox timeline. Three web searches.
+
+- 2026-11-22: two web searches and one download on the 90-day bases report. Results under Facts.
 
 ## Options
 
