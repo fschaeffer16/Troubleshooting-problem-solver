@@ -220,6 +220,19 @@ Read 2026-11-22: Fox News, https://www.foxnews.com/politics/inside-pentagons-doo
 - Search summaries also say it is a planned standard with no deadline and no budget given. EXCERPT.
 - What it shows: the Pentagon is planning for attacks on civilian infrastructure at home. What it does not show: that any outage in this problem was such an attack, or that the Pentagon expected these outages.
 
+### Seventh round, 2026-11-22 20:04 UTC: Delta outage, United outage, router detail
+
+Frank sent https://www.foxnews.com/us/faa-lifts-ground-stop-atlanta-bound-delta-flights-system-outage. Read, with two linked Fox articles. All news reports.
+
+Correction to the sixth round: "Outages reported after Nov 18: NOT FOUND" was true at 05:45 UTC on Nov 22. The Delta outage came later that morning. The thread also missed the United outage of Nov 16 in its earlier reading.
+
+- Delta, Nov 22 (Fox, published 11:53 AM EST, updated 1:21 PM EST): "A Sunday morning outage in Delta Air Lines' automated weight-and-balance system forced the Federal Aviation Administration (FAA) to briefly halt Atlanta-bound flights." Reported delays: "at least 3,500 Delta flights." Delta: "using manual workarounds." FAA on X, per Fox: "These delays are not related to any FAA air traffic systems." No cause given.
+- United, Nov 16 (Fox): United said it "resolved a technology issue that delayed flight departures" and "There is no indication that this was a cybersecurity-related issue." Passengers reported crews "could not connect to a weight system" and were "unable to get performance data for takeoff." United "did not confirm the passengers' descriptions of the affected systems." No cause given.
+- Pattern: two airlines, six days apart, both stopped by the system that supplies weight and takeoff data. For United this rests on passenger reports. Whether the two use the same vendor or software: NOT CHECKED. One search found no source naming a vendor for either. A search summary names Delta's system as ALIS and mentions an older multi-airline grounding tied to a vendor called AeroData; not shown to be connected. EXCERPT.
+- FAA router (Fox, Nov 15): two routers, from Texas and Arkansas, were taken to L3Harris headquarters in Florida for "deep diagnostics testing," with engineers from the FAA, Juniper and Cisco. Duffy: "We think it was the installation or the router that was the bad actor. But we're open, if we see something else." He said the President had "the whole of government on the phone on Friday" asking "Was this a cyber attack from a foreign nation?" and "We have no indication that that was at play here."
+- Fox, Nov 15: "The nationwide ground stop was the first since January 2023 and only the second since the Sept. 11, 2001, terrorist attacks." This supports treating the FAA event as rare.
+- FAA general statements page: last updated Monday, November 16, 2026. No statement on the Delta outage there. The FAA's X post: not read.
+
 ### What officials say about a link, from the Fox live page
 
 - DHS Secretary Mullin, on Fox: suggested AI could be partly to blame, a "ripple effect." Also said there is "no cyber threat that's taking place."
@@ -259,7 +272,7 @@ Ranked by the evidence read through 2026-11-22 05:45 UTC. None is proven as the 
 
 1. Separate failures, each set off by a change to a live system, in a period of heavy patching and upgrading. Evidence for: each incident now has its own stated cause, and each is a change. FAA router install (FAA, VERIFIED). NSA patching for the PHP flaws (DNI, on record). Chase software release, Apple internal update, Weather Service network maintenance, Microsoft latent defect (company statements through Fox). The DNI testified the causes differ. Evidence against: these are the organizations' own accounts; only the FAA's has been read at the source, and the FAA's root cause is not finished. Test: written root cause reports.
 2. Normal background outages, noticed because of one rare event. Evidence for: Google and AWS histories. Marriott, Schwab and Gmail were minor or unconfirmed. No new incidents found after Nov 18. Evidence against: Apple, Chase and the NSA were not minor.
-3. Shared equipment or vendor. Evidence for: none across incidents. Inside the FAA, the same contractor, L3Harris, was named by the FAA in a September 2025 outage (VERIFIED). Test: vendor for each incident.
+3. Shared equipment or vendor. Evidence for: United (Nov 16, passenger reports) and Delta (Nov 22) were both stopped by weight and takeoff data systems; shared vendor not checked. Otherwise none across incidents. Inside the FAA, the same contractor, L3Harris, was named by the FAA in a September 2025 outage (VERIFIED). Test: vendor for each incident.
 4. Intruders planting access, with outages as side effect or cover. Evidence for: the PHP flaws were open and exploited for weeks (CISA, VERIFIED). A court software vendor reported "suspicious automated activity" on Nov 13 (through Fox). The FBI is examining the FAA router, and officials are unsure why it behaved as it did (through Fox). Evidence against: the DNI testified no hacker techniques were found; no organization reports an intrusion in its outage. Test: the router analysis; whether the court vendor's incident is tied to the PHP flaws; CISA and FBI advisories.
 5. A hidden test before an attack. Evidence for: none found. Evidence against: denials only, which would be given either way. Test: same as 4.
 6. A distraction from something else. Evidence for: none found. Other news that week included the reported Iranian plot, which was raised at the same hearing and widely covered, so it was not hidden. Test: needs a target from Frank.
@@ -328,6 +341,8 @@ Added to the list as explanations 7 and 8. Who "them" is: not stated, asked.
 - 2026-11-22 05:45 UTC: catch-up. Re-downloaded FAA, Apple, Google, AWS, CISA, White House, House committee, L3Harris, Azure and Fox pages. Read the CNN hearing article and the Fox timeline. Three web searches.
 
 - 2026-11-22: two web searches and one download on the 90-day bases report. Results under Facts.
+
+- 2026-11-22 20:04 UTC: read three Fox articles (Delta, United, routers). One web search for a shared vendor. FAA statements page re-read.
 
 ## Options
 

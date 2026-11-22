@@ -8,5 +8,5 @@ Each entry carries: the problem in one line, its file in problems/, status, the 
 
 - Tech outages reported 2026-11-17. File: problems/tech-outages-2026-11-17.md
   - Status: researching
-  - Next step: the FAA, L3Harris and FBI finding on the router; Microsoft's own incident report; whether the court software incident of Nov 13 is tied to the PHP flaws. Owner: the thread.
+  - Next step: whether United and Delta share a weight and balance vendor or software, and the cause of each outage. the FAA, L3Harris and FBI finding on the router; Microsoft's own incident report; whether the court software incident of Nov 13 is tied to the PHP flaws. Owner: the thread.
   - Waiting on: Frank. A decision on regular check-ins, since the thread ran no checks from Nov 18 to Nov 22. Who he means by "them." The approved allowed-list clean-up in the settings.
