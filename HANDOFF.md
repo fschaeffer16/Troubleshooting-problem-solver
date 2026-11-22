@@ -13,7 +13,7 @@ A problem solver for Frank. The rules are in CLAUDE.md. Read it first.
 
 ## Problems in progress
 
-- Tech outages reported 2026-11-17 (problems/tech-outages-2026-11-17.md). Frank's position: "I don't believe all these outages are a coincidence". Leading explanation as of 2026-11-18: a wave of urgent patching for PHP flaws (CISA catalog, added 2026-10-26) breaking systems. On the record for the NSA only. Read the Causes considered section for the full ranking and tests. CISA's catalog feed downloads; its web pages refuse downloads.
+- Tech outages reported 2026-11-17 (problems/tech-outages-2026-11-17.md). Frank's position: "I don't believe all these outages are a coincidence". As of 2026-11-22: each incident has its own stated cause and each is a change to a live system; officials testified on Nov 18 that the causes differ and no attack was found. Open: the FAA router root cause (FBI involved), a suspected intrusion at a court software vendor on Nov 13. No new outages found after Nov 18. The thread only checks when woken; no schedule is approved.
 
 ## Standing rulings
 

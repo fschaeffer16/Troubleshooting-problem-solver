@@ -177,6 +177,35 @@ SEC. NOT CHECKED.
 - Apple's wording changed. During the outage, iCloud Account and Sign In read "All users are affected." After it, the same entry reads "Some users were affected."
 - Still no cause in the status data. "Internal update" is NOT FOUND there.
 
+### Sixth round, 2026-11-22 05:45 UTC: catch-up after four days
+
+The thread ran no checks between 2026-11-18 08:00 UTC and 2026-11-22 05:45 UTC.
+
+Read at the organizations' own sources. VERIFIED.
+
+- FAA Q&A page: still dated Sunday, November 15, 2026. One word changed since the saved copy ("we quickly disabled"). Still says the FAA and L3Harris "continue to investigate the root cause."
+- FAA general statements page, entry dated September 20, 2025, on a Dallas TRACON outage: "Oversight by L3Harris, an FAA contractor, failed to ensure that redundancies in the system functioned properly." So the FAA named the same contractor in an earlier failure 14 months before the ground stop.
+- White House Presidential Actions page: two new entries dated November 20 (National Adoption Month; an executive order on federal contracting). No national emergency proclamation. NOT FOUND, second check.
+- AWS public events: nothing new after Nov 15. Google Workspace: nothing new, last incident still 2026-09-25. Apple: one event, Stocks outage, Nov 18 07:52 to 14:55 PST.
+- CISA catalog, version 2026.11.20: 1,790 entries. Nine added Nov 17 to 20, including VMware vCenter, SAP NetWeaver, Cisco Expressway, Apache Axis.
+- House committee site confirms the hearing was held and carries a post describing "testimony that recent widespread IT outages are unlikely to have been caused by bad actors."
+
+Read in news reports (CNN hearing article updated Nov 18, 5:11 PM ET; Fox live page, 29 posts, latest dated Nov 18; Fox timeline updated Nov 17). Not confirmed at the organizations' own sources unless noted.
+
+- Hearing, Nov 18. Mullin: "We're 98% confident that there is no nefarious activity going on." DNI Clayton: "very high level of confidence" the outages were not a cyberattack. "They are different causes." On hacker techniques: "Do we see any of them here? We do not see them."
+- FAA. Transportation Secretary Duffy asked the FBI to send a team to help examine the router. "We've been able to recreate what happened in El Dorado. But the root cause of what happened, we don't have clarity yet." The FAA, L3Harris, HP, Cisco and the FBI are analyzing the hardware in Florida. It was "the 69th installation" of the router. FAA Administrator Bedford said the remaining 68 routers were disabled. Senator Rand Paul: officials "sound uncertain about exactly what happened to the router, why it was getting into areas it wasn't programed to do." Duffy earlier: "Our contractor didn't meet the moment or the equipment didn't meet the moment."
+- Court systems. Software vendor Journal Technologies: "On November 13, we identified suspicious automated activity targeting that technology." Court portals in California, Nevada, Washington, Canada and Australia were taken offline as a precaution. The company said it found "no evidence to date that criminal justice information has been exposed." This is a suspected intrusion attempt on the same day as the FAA ground stop. No source links the two.
+- Workday: a widespread outage on Nov 13. Cause not given.
+- Banks. Fox: the Nov 16 incident "was traced to a software release JPMorgan Chase rolled out earlier Monday." "The impact was limited to JPMorgan Chase and transactions at other financial institutions in which JPMorgan Chase was a party." Bank of America: "systems have been operating normally today." Zelle: "Zelle is not down." This is consistent with Frank's "It was more than Chase Bank": customers of other banks were affected, through transactions involving Chase.
+- Apple, statement quoted by Fox: "Many of our systems are back up and running after an internal update caused some outages this morning." Frank's report holds, through Fox. Not on Apple's status page.
+- National Weather Service, per Fox: "Routine network maintenance caused technical problems." Frank's report holds, through Fox. Not found on weather.gov.
+- Microsoft, per Fox: executive Charles Lamanna attributed the failure to "a previously undetected software defect, increased traffic and reduced server capacity." A search summary says the defect dated from July and was in a fix for networking gateway servers. Microsoft's own post: not read.
+- Marriott: resolved, "review found no sign of cyberattack."
+- DNI Clayton on Fox Business, per Fox: institutions "installing security patches and upgrading systems, with some systems failing to restart or communicate as expected."
+- Dr. Ram Dantu, University of North Texas, former Cisco director, to Fox: midday upgrades are "strange and rare." He warned a foreign adversary could plant malware that "will keep quiet for a long period of time," and urged scans. This is an expert opinion, with no evidence cited that it happened.
+- Also that week, per CNN: reporting on an alleged Iranian plot to detonate a dirty bomb in Washington, DC, raised at the same hearing.
+- Outages reported after Nov 18: NOT FOUND in the Fox live page, the status pages above, or one web search.
+
 ### What officials say about a link, from the Fox live page
 
 - DHS Secretary Mullin, on Fox: suggested AI could be partly to blame, a "ripple effect." Also said there is "no cyber threat that's taking place."
@@ -212,16 +241,15 @@ SEC. NOT CHECKED.
 
 ## Causes considered
 
-Ranked by the evidence read through 2026-11-18 02:33 UTC. None is proven as the explanation for the whole cluster.
+Ranked by the evidence read through 2026-11-22 05:45 UTC. None is proven as the explanation for the whole cluster.
 
-1. A shared upstream trigger: a wave of urgent security patching, set off by the PHP flaws of October 2026, breaking systems at separate organizations. Evidence for: DNI Clayton on the record for the NSA (via CNN). CISA catalog confirms the flaws, the dates and the urgency (VERIFIED). Stated causes elsewhere are also changes: Apple "internal update" and Weather Service "routine maintenance" (Frank's reports, not checked), Chase "software release" (one news report). Evidence against: no source ties any incident other than the NSA's to this patching. Test: each organization's own cause statement; whether the affected systems run PHP; the CISA alert of Oct 21; the Nov 18 House hearing.
-2. Separate failures that share only a type of trigger, a change to a live system, with no common upstream cause. Evidence for: FAA router install (VERIFIED), a different kind of change. Microsoft "networking bug dating back to July" (via Fox). Test: Microsoft's own incident report; FAA and L3Harris root cause report.
-3. Normal background outages, noticed because of one rare event. Evidence for: Google lists 31 incidents in 12 months; AWS had a Nov 15 outage that drew no coverage in the pages read. Evidence against: Apple's Nov 17 outage affected "All users"; AWS November pace slightly above recent months. Test: 12-month histories for more organizations.
-4. Shared equipment or vendor. Evidence for: none found. Leads: Juniper routers and L3Harris at the FAA. Test: vendor and equipment for each incident.
-5. A deliberate attack causing the outages. Evidence for: none found. The PHP flaws are being exploited somewhere, per CISA, but no source says an outage here was an intrusion. Evidence against: statements from the FAA, the White House, DHS and the DNI, with no evidence shown. Test: CISA and FBI statements, root cause reports, the House hearing.
-6. AI-written code changes, as Secretary Mullin suggested. Evidence for: his statement only. Possibly a loose account of explanation 1. Test: the same incident reports.
-
-Explanations 1, 2 and 3 can all be partly true at once. The FAA fits 2. The NSA fits 1. The small ones fit 3.
+1. Separate failures, each set off by a change to a live system, in a period of heavy patching and upgrading. Evidence for: each incident now has its own stated cause, and each is a change. FAA router install (FAA, VERIFIED). NSA patching for the PHP flaws (DNI, on record). Chase software release, Apple internal update, Weather Service network maintenance, Microsoft latent defect (company statements through Fox). The DNI testified the causes differ. Evidence against: these are the organizations' own accounts; only the FAA's has been read at the source, and the FAA's root cause is not finished. Test: written root cause reports.
+2. Normal background outages, noticed because of one rare event. Evidence for: Google and AWS histories. Marriott, Schwab and Gmail were minor or unconfirmed. No new incidents found after Nov 18. Evidence against: Apple, Chase and the NSA were not minor.
+3. Shared equipment or vendor. Evidence for: none across incidents. Inside the FAA, the same contractor, L3Harris, was named by the FAA in a September 2025 outage (VERIFIED). Test: vendor for each incident.
+4. Intruders planting access, with outages as side effect or cover. Evidence for: the PHP flaws were open and exploited for weeks (CISA, VERIFIED). A court software vendor reported "suspicious automated activity" on Nov 13 (through Fox). The FBI is examining the FAA router, and officials are unsure why it behaved as it did (through Fox). Evidence against: the DNI testified no hacker techniques were found; no organization reports an intrusion in its outage. Test: the router analysis; whether the court vendor's incident is tied to the PHP flaws; CISA and FBI advisories.
+5. A hidden test before an attack. Evidence for: none found. Evidence against: denials only, which would be given either way. Test: same as 4.
+6. A distraction from something else. Evidence for: none found. Other news that week included the reported Iranian plot, which was raised at the same hearing and widely covered, so it was not hidden. Test: needs a target from Frank.
+7. AI-written code changes. Evidence for: Mullin's statement only. Evidence against: FAA Administrator Bedford called it "completely unfounded"; Microsoft ruled it out. 
 
 ### Frank's question, 2026-11-18
 
@@ -282,6 +310,8 @@ Added to the list as explanations 7 and 8. Who "them" is: not stated, asked.
 - 2026-11-18 02:33 UTC: re-downloaded the CNN article (changed since first read). Read CISA's Known Exploited Vulnerabilities catalog. The CISA alert page of 2026-10-21 refused the download (403).
 
 - 2026-11-18 02:42 UTC: read the PHP project's news archive and change log. www.sec.gov refused the request as an undeclared automated tool.
+
+- 2026-11-22 05:45 UTC: catch-up. Re-downloaded FAA, Apple, Google, AWS, CISA, White House, House committee, L3Harris, Azure and Fox pages. Read the CNN hearing article and the Fox timeline. Three web searches.
 
 ## Options
 
