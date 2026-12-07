@@ -55,3 +55,4 @@ Next step: the FAA router finding, Microsoft's own report, and the court softwar
 - Round fourteen, 2026-12-07: Frank asked about the missing records, the tag swap and the clerk site. Corrected: the city denied camera footage and reports, not tracking data (AVL data is quoted in the affidavit). Clerk and State Attorney sites blocked; requested.
 - Later, 2026-12-07: clerk case search opens but is behind reCAPTCHA; not passed. sa15.org (no www) needed. Frank given steps to pull the affidavits himself.
 - Later, 2026-12-07: Frank asked for only the gaps that would help keep the case in federal court and hold the city to account. Shortlist of 11 proposed; waiting on his choice. No PDF built.
+- Later, 2026-12-07: shortlist verified item by item against the complaint text; Barnett v. MacArthur and Grider v. City of Auburn read at the Eleventh Circuit site. Found a new risk: the intracorporate conspiracy doctrine. Recommended dropping the insurance item.

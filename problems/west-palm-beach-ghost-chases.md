@@ -427,6 +427,30 @@ Proposed, officers: (7) Etienne's own knowledge, with paragraph 91 brought into 
 Left out as not helping keep the case federal: Florida statute cites, state claims against officers, Pinellas Park, corrupt motive (no evidence), "records do not exist", FBI homicide counts, the 2022 audit follow-up (unchecked).
 Status: proposed only. No PDF built.
 
+## Shortlist verified against the complaint and case law (2026-12-07)
+
+Frank's words: "Make sure these are real gaps. Make sure they are based in case law the cite that law where you can" and "make sure these are all arguments for why it should stay in federal court".
+
+Why federal court depends on these: 28 U.S.C. 1367(c)(3) (read at govinfo): the court "may decline to exercise supplemental jurisdiction" if it "has dismissed all claims over which it has original jurisdiction". If every federal count falls, the state counts can be sent to state court, where the cap applies.
+
+New cases read at source this round:
+- Barnett v. MacArthur, No. 18-12238 (11th Cir. Apr. 15, 2020), published, https://media.ca11.uscourts.gov/opinions/pub/files/201812238.pdf. "Monell . . . and its progeny do not require that a jury must first find an individual defendant liable before imposing liability on local government" (quoting Anderson v. City of Atlanta). "municipal liability can exist if a jury finds that a constitutional injury is due to a municipal policy, custom, or practice, but also finds that no officer is individually liable for the violation." It quotes with approval Fagan v. City of Vineland (3d Cir. 1994, en banc): "in a substantive due process case arising out of a police pursuit, an underlying constitutional tort can still exist even if no individual police officer violated the Constitution."
+- Grider v. City of Auburn, No. 09-13261 (11th Cir. Sept. 7, 2010), published, https://media.ca11.uscourts.gov/opinions/pub/files/200913261.pdf. A section 1983 conspiracy needs "the actual denial of some underlying constitutional right". "the intracorporate conspiracy doctrine bars Plaintiffs' § 1983 conspiracy claims" against two officers of the same police department. The court recognizes an exception "for criminal conspiracies where the conduct violates the federal criminal code" (McAndrew) and did not reach other exceptions ("independent personal stake").
+
+Check of each item (complaint word searches run this round):
+1. Impunity link. Real gap: "impunity", "embolden", "learned", "no consequence" 0 hits. Law: Bryan County, 520 U.S. 397: the municipality must be the "moving force"; Canton, 489 U.S. 378: the deficiency "must be closely related to the ultimate injury".
+2. Monitored one officer, not the others. Partial gap: the facts are pleaded (paragraphs 93, 318, 319: "imposed no heightened supervision"); the contrast is not drawn. Law: Pembaur, 475 U.S. 469: liability attaches where "a deliberate choice to follow a course of action is made from among various alternatives".
+3. 2023 policy sentence. Real gap: "shadowing", "tracking" 0 hits. Source is CBS12 only. Law: Praprotnik, 485 U.S. 112: a practice "so permanent and well settled as to constitute a 'custom or usage' with the force of law".
+4. Tracking data not watched. Real gap: "AVL" appears once, inside the quoted affidavit, for speed. No case read that is on point. Supports deliberate indifference under Canton only as a fact.
+5. Insurance payouts. Real gap (0 hits) but weak in law: Connick v. Thompson, 563 U.S. 51, asks for "a pattern of similar constitutional violations"; payouts for crashes are not shown to be violations. Recommend dropping from the shortlist.
+6. City claim stands alone. Real gap: "qualified immunity", "even if", "regardless of whether" 0 hits. Law: Owen, 445 U.S. 622: "We hold, therefore, that the municipality may not assert the good faith of its officers or agents as a defense to liability under § 1983"; Barnett (above). Limit: Heller, 475 U.S. 796: no city damages when "the officer inflicted no constitutional harm".
+7. Etienne's own knowledge. Real gap: Count IV incorporates paragraphs 1 to 63 only; paragraph 91 is outside. Law: Lewis, 523 U.S. 833, 836: "only a purpose to cause harm unrelated to the legitimate object of arrest will satisfy the element of arbitrary conduct shocking to the conscience"; Fed. R. Evid. 404(b)(2).
+8. Aid in 2021, flight in 2024. Real gap: no mention of his 2021 conduct at the scene. Law: Rule 404(b)(2) ("knowledge ... absence of mistake"); Lewis.
+9. Conspiracy counts. Real gaps: the tag swap and non-apprehension are not in the conspiracy counts; "intracorporate" 0 hits. But Grider makes these counts the weakest federal claims: all seven worked for one department. Revised advice: put the tag swap into the due process counts as evidence of purpose, and plead the criminal-conduct exception. The exception Grider recognizes is for federal crimes; these are state charges. Open risk.
+10. "Interview" motive. Real gap: "interview" (of the driver), "Varela" 0 hits. Law: Lewis covers a chase "aimed at apprehending a suspected offender".
+11. Maroto declined to chase. Real gap: 0 hits. No case on point; a fact going to obviousness.
+Not read: the plaintiffs' opposition brief. Page pinpoints not confirmed except Lewis 836.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
