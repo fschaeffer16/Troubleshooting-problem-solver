@@ -668,6 +668,20 @@ Read again at source (slip opinion pages 2 to 18), VERIFIED:
 - TAC check: D.E. 70 pleads "a purpose to cause harm unrelated to the legitimate object of arrest" for Danielovich, Etienne and Rekdahl, and "regardless of intent" for the others. The officers call this conclusory (D.E. 79).
 - Reporter citation for Soakai: not checked.
 
+### Who pays when only the officers are left in the case (2026-12-07)
+
+Frank, 2026-12-07: "they were never shut out from suing the city right? That is probably why the city settled right? Plus even if you fire the officers isn't the city still liable for their actions while they were employed?"
+
+- Soakai footnote 1 (VERIFIED): the claim against the City of Oakland was dismissed by the district court. So the family was shut out from the city at that stage. Whether that dismissal was final or with leave to amend: not checked. Why Oakland paid: not checked. California's rule on a city paying for its officers: not read.
+- Florida Statutes 111.071, 2026 edition, read at www.flsenate.gov. VERIFIED:
+  - A municipality "is authorized to expend available funds to pay" a final judgment for the act of an officer in a civil rights lawsuit.
+  - "If the civil action arises under s. 768.28 as a tort claim, the limitations and provisions of s. 768.28 governing payment shall apply."
+  - "If the action is a civil rights action arising under 42 U.S.C. s. 1983, or similar federal statutes, payments for the full amount of the judgment may be made unless the officer, employee, or agent has been determined in the final judgment to have caused the harm intentionally."
+  - (1)(b): the same for "Any compromise or settlement".
+  - Applies to a municipality "which has been excluded from participation in the Insurance Risk Management Trust Fund". Whether West Palm Beach fits: not checked.
+  - "authorized" and "may": the city is allowed to pay, not required.
+- Perez v. City of Sweetwater (11th Cir. 2019), quoting Connick and Monell (VERIFIED): a city is liable under section 1983 only for its own acts, not for employing the officer. Firing does not change that either way.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
