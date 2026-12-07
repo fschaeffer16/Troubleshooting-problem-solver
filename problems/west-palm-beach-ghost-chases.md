@@ -467,6 +467,23 @@ Frank's words: "Do you have access to their filings to confirm the gaps and even
 - D.E. 104 (plaintiffs, Dec. 2, 2026): cites Perez v. City of Sweetwater (S.D. Fla. 2016) and City of New Port Richey v. Lamko (Fla. 2d DCA 2023) and relies on 768.28(9)(d). So the earlier "no cite to 768.28(9)(d)" gap is now covered in briefing. Barnett v. MacArthur and Fagan: 0 hits in any filing in hand.
 - Effect on the shortlist: an amended complaint is closed off by D.E. 69 unless the court allows it. New law can still go in by a notice of supplemental authority under Local Rule 7.8, as the plaintiffs did on Dec. 2. New facts cannot go in that way. Local Rule 7.8 itself not read.
 
+## What the officers' own filings say about impunity (round sixteen, 2026-12-07)
+
+Frank's words: "Go through the officers motion to dismiss and their reply and find something that shows they were operating - in their minds with impunity based on lack of oversight."
+
+Read: D.E. 79 (motion), D.E. 93 (reply), and the answers D.E. 49 (Danielovich), D.E. 50 (Etienne), D.E. 62 (Rekdahl). Word searches: "impunity", "oversight" 0 hits in 79 and 93. No filing states what any officer believed. These are lawyers' arguments, not sworn statements.
+
+Passages that can be used (VERIFIED, quoted):
+- D.E. 93, section V: the "inference of synchronized concealment is answered by the TAC's own description of the GHOST unit, whose officers ordinarily 'operated in unmarked vehicles and communicated on separate radio channels that were not recorded or monitored by Dispatch.' ... A covert unit operating covertly is the independent explanation for the parallelism".
+- D.E. 93, section I: "A violation of departmental policy is a matter for the department; it is not a constitutional violation, and it does not become one by repetition." Also: pursuing "without radio notification, without supervision, and without body-worn cameras speaks to how they pursued".
+- D.E. 79, section IV: "the TAC describes seven officers committing parallel violations of the same pursuit policy".
+- D.E. 79, section IV: all seven are "employees of a single municipal entity" and acted "within the course and scope of their employment".
+- D.E. 50 (Etienne): admits he "was acting under the color of law and within the course and scope of his employment"; defense 3: "at all times material, he acted in good faith, without malice and in pursuit of a lawful and legal duty".
+- D.E. 62 (Rekdahl): same admission and the same good-faith defense; declines to answer many paragraphs "based on the grounds of his Florida and Federal Constitutional rights and privileges to not be compelled to be a witness against himself".
+- D.E. 79 footnote point: plaintiffs obtained "the State Attorney's investigative file, video, and vehicle-tracking data".
+
+Reading (ASSUMPTION): the officers' defense to conspiracy is that going dark needed no agreement because it was how the unit ordinarily worked. That is the custom the city counts need, stated by the officers' own counsel. Whether a statement in a brief binds a party as an admission: not checked. Whether an adverse inference from invoking the Fifth Amendment is allowed in a civil case in this circuit: not checked.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
