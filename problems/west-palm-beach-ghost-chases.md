@@ -89,6 +89,34 @@ GHOST and the department (WLRN)
 - Adderley dissolved GHOST after the 2024 crash. He was fired in October 2024. The mayor referred to the crash investigation when he spoke about the firing (WPTV).
 - Chief Tony Araujo plans a new street crimes unit.
 
+## Case law on the federal suit (round three, 2026-12-07)
+
+Frank, 2026-12-07: "I want you to look up case law on the federal suit they are filing. I think they are filing in federal court because state court caps awards at 225k or something ridiculous like that. I am wondering why they are not filing for civil rights violations rather than constitutional rights violations..."
+
+Read at source (www.govinfo.gov: United States Code, United States Reports, court opinions). All VERIFIED unless marked.
+
+- 42 U.S.C. 1983, "Civil action for deprivation of rights", in Chapter 21, "Civil Rights". Liability for depriving a person of "rights, privileges, or immunities secured by the Constitution and laws". So a section 1983 civil rights claim is a claim that a constitutional or federal right was violated. They are one thing, not two.
+- County of Sacramento v. Lewis, 523 U.S. 833 (1998). Police chase death. "only a purpose to cause harm unrelated to the legitimate object of arrest will satisfy the shocks-the-conscience test." Negligence is "categorically beneath" the threshold. The rule is framed for a chase "aimed at apprehending a suspected offender" where the officer must make "an instant judgment".
+- DeShaney v. Winnebago County, 489 U.S. 189 (1989). The Due Process Clause "imposes no duty on the State to provide members of the general public with adequate protective services." A duty arises from custody. The Court noted the State there "played no part in their creation, nor did it do anything to render him more vulnerable."
+- Monell v. Department of Social Services, 436 U.S. 658 (1978). A city is not liable under 1983 just because it employs the wrongdoer. It is liable when its "policy or custom" inflicts the injury.
+- City of Canton v. Harris, 489 U.S. 378 (1989). Failure to train counts only when it "amounts to deliberate indifference".
+- City of Newport v. Fact Concerts, 453 U.S. 247 (1981). "A municipality is immune from punitive damages under § 1983."
+- Howlett v. Rose, 496 U.S. 356 (1990), a Florida case. A state sovereign immunity defense is not available against a 1983 claim, in state court or federal court.
+- Pearson v. Callahan, 555 U.S. 223 (2009). Qualified immunity applies unless the right was "clearly established" at the time.
+- Ziglar v. Abbasi, 582 U.S. 120 (2017). Describes the intracorporate-conspiracy doctrine. Courts are split on whether it applies to civil rights conspiracies, so officials got qualified immunity on the conspiracy claim.
+- 28 U.S.C. 1367. A federal court hearing a federal claim can also hear related state claims.
+- Ellis v. Ogden City, No. 08-4166 (10th Cir. Dec. 17, 2009). Bystander killed in a chase. Complaint said officers ignored an order to stop and gave dispatch false information. Dismissed: no facts showing intent to harm. Not binding in Florida (different circuit).
+
+Not read at source:
+- Florida Statutes 768.28(5), the cap. EXCERPT (search summary of the Legislature's site): $200,000 per person, $300,000 per incident. Bills to raise it (HB 145, SB 1366) were filed for 2026. Whether either passed: not checked. Florida Legislature sites are not on the allowed list.
+- Eleventh Circuit cases on chases and bystanders. Its site is not on the allowed list. This is the law that binds the judge here.
+- The complaint, the motion and the opposition.
+
+Reasoning (ASSUMPTION, labeled):
+- The cap attaches to the state-law claims, not to the courthouse. Moving to federal court does not lift it. Only the federal 1983 claims escape it.
+- That is why the motion to dismiss matters: if the federal claims fall, what remains is the capped wrongful death claim against the city.
+- The plaintiffs' likely path around Lewis: this was not an "instant judgment" arrest chase but a covert pursuit over a traffic stop, and leaving the scene shows more than negligence. Not confirmed against the opposition brief.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
