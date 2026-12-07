@@ -50,3 +50,4 @@ See DECISIONS.md.
 - 2026-12-07 round eighteen is in the problem file. Old federal opinions: https://static.case.law/<reporter>/<vol>/cases/<page4>-01.json (f2d, f3d), allowed by Frank today. Case texts saved in problems/evidence/cases/.
 - 2026-12-07: IA 24-005 is coming from the plaintiffs' lawyer through Frank; no public records request needed unless that fails. When it arrives: check who the officers thought was driving, whether any of the seven tried their own stop, and Maroto's statement.
 - 2026-12-07 round nineteen in the problem file. Tell-the-lawyer item: D.E. 104 cites Perez v. Sweetwater (2016) without its 2019 appeal, No. 18-10498. Next: read Soakai once the Ninth Circuit site is allowed.
+- 2026-12-07 round twenty: closest case found is Estate of Soakai v. Abdelaziz (9th Cir. 2025), saved in problems/evidence/cases/. Not cited in any filing seen. Supreme Court dockets: https://www.supremecourt.gov/RSS/Cases/JSON/<docket>.json
