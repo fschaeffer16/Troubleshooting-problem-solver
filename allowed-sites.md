@@ -182,6 +182,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.who.int | baseline | yes | On the list before 2026-11-17 |
 | www.wlrn.org | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www.wpbf.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
+| www.wpb.org | swap | yes | City of West Palm Beach (auditor reports). West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www.wptv.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www12.statcan.gc.ca | baseline | yes | On the list before 2026-11-17 |
 | www.youtube.com | baseline | yes | On the list before 2026-11-17 |
@@ -224,3 +225,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-12-07: Frank added www.wlrn.org, dockets.justia.com, www.courtlistener.com, www.wpbf.com, cbs12.com, www.wflx.com, www.wptv.com and www.palmbeachpost.com for the West Palm Beach case. Also found on the list and not requested by this thread: edudata.fldoe.org, nces.ed.gov, www.flasha.org. 169 entries, 164 unique. Confirmed by reading the settings. The approved clean-up is still not done.
 - 2026-12-07: Frank added www.leg.state.fl.us, www.flsenate.gov and media.ca11.uscourts.gov. Confirmed by download test (all three answered 200). Settings not re-read, so the counts in the header are from the earlier read plus three: 172 entries, 167 unique.
 - 2026-12-07: Frank added library.law.fsu.edu (Florida Supreme Court records, West Palm Beach case). Confirmed by download test. Not yet placed in the sorted table; settings not re-read.
+- 2026-12-07: Frank added www.wpb.org (city audit reports, West Palm Beach case). Confirmed by download test. Settings not re-read; header counts stale.

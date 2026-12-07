@@ -325,6 +325,20 @@ Weak points in the argument itself:
 
 Not checked: the plaintiffs' Sept. 24, 2026 opposition brief. Any of these gaps may be filled there.
 
+## The city's own audit records (round ten, 2026-12-07)
+
+Frank added www.wpb.org. Opened: the Internal Auditor's Office pages (home, Reports and Peer Reviews, Audit Plans, Audit Committee Meetings).
+
+- VERIFIED: Police Internal Affairs Audit, AUD20-05, March 29, 2022, 30 pages. Source: https://www.wpb.org/files/assets/city/v/1/internal-auditors-office/peer-review-reports/police-internal-affairs-au.pdf. Copy saved in problems/evidence/. Signed by Chief Internal Auditor Beverly Mahaso; copied to Mayor Keith James, City Administrator Faye Johnson and Chief Franklin Adderley.
+  - Period audited: January 2018 to October 2020. 291 investigations in that period, 8 of them Critical Incident Team cases (firearm discharges or "police vehicle pursuits with serious bodily injury": 2 in 2018, 5 in 2019, 1 in Jan. to Oct. 2020).
+  - Findings: 57% of citizen complaints took longer than the 60-day internal limit; 22% of discipline took longer than the 180-day legal limit; 122 instances of noncompliance with policy; concerns in 13 of 15 sampled investigations (87%), including "insufficient/missing support for decisions" in 7 and one case where the subject officer conducted the investigation; Internal Affairs reported 14 use-of-force incidents when the system held 348, and 334 (96%) had no data entered for trend tracking or "early intervention".
+  - "The decision to initiate an Internal Affairs investigation rests solely on the Police Chief."
+  - The Police Department agreed with all six recommendations. So this audit shows notice. It does not show a refusal.
+  - The audit does not mention GHOST and does not review pursuits. Its period ends before the 2021 chase.
+- VERIFIED: Addendum to the Payroll and Overtime Audit, AUD19-04, March 29, 2022: "inaccurate timecard reporting that contained overlapping hours within the City's Police Department". Same day, same recipients path (Audit Committee). Ties to the later double-dipping firings. Not read past the cover letter.
+- NOT FOUND on the auditor's pages: the "2021 Special Investigations Audit" (complaint paragraphs 76 to 80, the declined body camera recommendation) and the 2021 "Santos and Santos" or "Stratified Policing" assessment. The reports page lists no audit by that name. Where the plaintiffs got it is not checked. This is the document the oversight claim leans on most.
+- Not checked: whether the city carried out the six agreed recommendations (no post-audit report for AUD20-05 is listed); Audit Committee minutes.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
