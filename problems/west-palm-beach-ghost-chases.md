@@ -418,6 +418,15 @@ Frank's words: "The city says pursuit records 'do not exist'. Does this not show
 
 - 2026-12-07, Frank's words: "the city's lack of oversight created an environment in which these officers believed they could act with impunity. Also, did the plantiff attempt to speak with man who they were chasing?" Checked in the complaint: the words "impunity", "embolden" and "culture" appear 0 times; "condoning", "tolerating" and "acquiescing" are pleaded against the city. Copeland is not a defendant. The complaint uses only his recorded statement to Boynton Beach police (paragraph 24 and the affidavit). Whether the plaintiffs' lawyers tried to speak with him: NOT FOUND in the complaint or any story read. His criminal case is pending.
 
+## Shortlist proposed to Frank (2026-12-07, waiting on his choice)
+
+Frank's words: "I only want gaps we think should go into the plantiff's brief on this and only the things that you think based on all you have found would really boost their case to keep it in federal court. Not just the limit on damages but also the need to hold the city responsible and accountable financially in order to change the way they act."
+
+Proposed, city: (1) plead the impunity link, what the officers learned from no consequences; (2) the city monitored Danielovich and not Etienne or Rekdahl; (3) the May 2023 policy sentence on "monitoring, tracking, shadowing, following" as knowledge; (4) tracking data recorded 119 mph and nobody acted; (5) insurance payouts rising from under $900,000 to about $4.2 million as notice; (6) say plainly the city claim stands even if the officers win qualified immunity.
+Proposed, officers: (7) Etienne's own knowledge, with paragraph 91 brought into his counts; (8) aid in 2021 against flight in 2024; (9) the hiding began before the crash, with the tag swap and non-apprehension added to the conspiracy counts; (10) meet the "interview the driver" motive head on; (11) Maroto declined to chase.
+Left out as not helping keep the case federal: Florida statute cites, state claims against officers, Pinellas Park, corrupt motive (no evidence), "records do not exist", FBI homicide counts, the 2022 audit follow-up (unchecked).
+Status: proposed only. No PDF built.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
