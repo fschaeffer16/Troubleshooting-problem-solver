@@ -181,8 +181,8 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.whitehouse.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | www.who.int | baseline | yes | On the list before 2026-11-17 |
 | www.wlrn.org | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
-| www.wpbf.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www.wpb.org | swap | yes | City of West Palm Beach (auditor reports). West Palm Beach case. Added by Frank 2026-12-07. Opens |
+| www.wpbf.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www.wptv.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www12.statcan.gc.ca | baseline | yes | On the list before 2026-11-17 |
 | www.youtube.com | baseline | yes | On the list before 2026-11-17 |
