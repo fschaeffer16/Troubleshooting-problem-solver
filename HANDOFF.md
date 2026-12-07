@@ -30,3 +30,8 @@ See DECISIONS.md.
 
 - Reading pages: the page-reading tool (WebFetch) fails on sites added during the 2026-11-17 session. Shell downloads (curl) work and Frank approved them that day. www.dhs.gov, www.nsa.gov and www.jpmorganchase.com refuse shell downloads (403). status.cloud.microsoft needs a browser.
 - allowed-sites.md has a list check dated 2026-11-17. Frank approved the clean-up. The thread cannot change the allowed list: both changes it sent were rejected by the environments service. Frank makes the changes in the settings; the thread reads the list and updates allowed-sites.md.
+
+## Update 2026-12-07
+
+- New problem: West Palm Beach "ghost chases" case. File: problems/west-palm-beach-ghost-chases.md. Nine searches run. Every fact is EXCERPT. No source page opened: all the sites that carry the case are off the allowed list. Site requests given to Frank in code format. Federal case number from search: 9:25-cv-81544, Southern District of Florida.
+- Tech outages problem: nothing checked since 2026-11-22 20:04 UTC. Still no check-in schedule from Frank.
