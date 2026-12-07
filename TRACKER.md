@@ -29,3 +29,4 @@ Each entry carries: the problem in one line, its file in problems/, status, the 
 - 2026-12-07: Frank asked the plaintiffs' lawyer for the internal affairs file ("I can get it from the lawyer. I just asked for it."). Waiting on that file. Frank given the list of what can be cited now.
 - 2026-12-07 round nineteen: filtered sweep run. Found Perez v. Sweetwater later history (11th Cir. 2019, verdict against city set aside). Soakai (9th Cir. 2025) not read, sites blocked. Waiting on Frank: cdn.ca9.uscourts.gov and www.supremecourt.gov; IA file from the lawyer.
 - 2026-12-07 round twenty: Soakai (9th Cir. 2025) read; Supreme Court denied review Mar. 2, 2026. Filings grepped item by item. Waiting on Frank: IA file from the lawyer; whether to revise the PDF.
+- 2026-12-07: outcomes checked. Soakai reported settled for $17 million (news, not opened); Browder $8.5 million (news, not opened); no surviving federal jury award found.

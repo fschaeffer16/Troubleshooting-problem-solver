@@ -576,6 +576,17 @@ Pattern (ASSUMPTION, reasoning from the cases read): bystander claims lose when 
 - Limits: Ninth Circuit, not binding here. Soakai had the "hoped he died" statement; this case has the driver's statement (complaint 24). NOT CHECKED: whether the Eleventh Circuit accepts a state-created-danger claim; earlier DeShaney note stands for this circuit until checked.
 - Grep of complaint, D.E. 104, D.E. 93 (which quotes the plaintiffs' response), D.E. 79, D.E. 78 run for each law and fact item; counts in SESSIONS notes below. Not in any of them: Owen, Myers, Barnett, Soakai, Sauers, Browder, Dean, the Perez appeal, Salvato, Heller, "terrorize", "impunity", Maroto, Varela, the 2023 policy wording, "rests solely", the Dunleavy quote, Etienne's 2021 aid, the officers' answer denials. In the complaint: no written objectives, unrecorded channel, 2021 chase, audit figures, Danielovich review, "heightened supervision", Rekdahl June 9, 2024, 119 mph, 8:20 stop, Dunleavy, unregistered tags. Plaintiffs' response briefs themselves not seen.
 
+## Awards to families in bystander cases (2026-12-07)
+
+Frank: "So you have not found any federal cases that went forward and results in an award for the families of the victims?"
+
+- VERIFIED: no federal jury award to a bystander's family that held up has been found. Perez (S.D. Fla.): $1,000,000 jury award against the city, set aside, affirmed 2019.
+- EXCERPT (search summaries of Oaklandside, KTVU, KALW, Aug. 13 to 15, 2026; articles not opened): Soakai settled for $17 million in late July 2026, before trial, after the Ninth Circuit ruling and the Supreme Court's denial. Reported as an Oakland police "ghost chase". City Council approval not confirmed.
+- EXCERPT (search summary of AP via KANW and Albuquerque Journal, Mar. 2017; not opened): Browder v. City of Albuquerque settled for $8.5 million after the Tenth Circuit denied the officer immunity; city agreed to training and oversight changes.
+- EXCERPT: Flores v. City of South Bend still pending in federal court as of Jan. 2026 (WVPE). Dean v. McKinney outcome NOT FOUND.
+- State-law settlements found by search (not federal civil rights): Durham $2.25 million; Indianapolis $450,000; Fort Worth $250,000.
+- ASSUMPTION: the money in these cases comes by settlement once the case survives dismissal and immunity, not by verdict.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
