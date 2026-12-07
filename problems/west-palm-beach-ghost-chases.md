@@ -591,6 +591,18 @@ Frank: "So you have not found any federal cases that went forward and results in
 
 - VERIFIED 2026-12-07 (Oaklandside, Aug. 13, 2026, and KTVU, both opened and read): Oakland agreed to pay $17 million to settle the Soakai family's suit. Paid to Lavinia Soakai, Daniel Fifita, Ina Lavalu and Samieuela Finau. Source of the figure: the family's law firm, Pointer and Buelna. Both outlets call it a police "ghost chase". KTVU: body camera video recorded an officer hoping the fleeing driver was dead; both officers got termination letters in 2023. This upgrades the earlier EXCERPT entry. It is a settlement, not a court award.
 
+### Soakai: the order of events, from Frank's upload of the Oaklandside article (2026-12-07)
+
+Upload saved as problems/evidence/oaklandside-soakai-17m-settlement-2026-08-13.pdf. Text layer is garbled, so pages 3 and 4 were read as images. VERIFIED on page 4:
+
+- Heading: "The city attempted to have the Soakai family's lawsuit thrown out". Suit filed 2023 against Oakland and the two officers. The city invoked qualified immunity.
+- "The officers argued at the Ninth Circuit that they should not be liable because the person who was killed in the chase they initiated was not the suspect they were after."
+- "in 2025, the Ninth Circuit Court of Appeals ruled against Oakland and secured the family's right to sue the officers."
+- Buelna: "For nearly four years, they fought to hold these officers accountable, taking their case from federal district court all the way to the United States Supreme Court and back again."
+- Page 3: both officers "resigned in 2025, according to KTVU".
+
+Frank's point, 2026-12-07: "the settlement would never have been 17M if the case was not allowed to proceed in federal court". The order supports it: dismissal fight lost by the city (May 2025), review denied (Mar. 2, 2026), settlement reported Aug. 13, 2026. ASSUMPTION: that the ruling caused the size of the settlement. No source states the city's reason. Not checked: whether California law would have capped a state-court award.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
