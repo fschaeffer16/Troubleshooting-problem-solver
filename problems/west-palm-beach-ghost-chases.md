@@ -153,6 +153,56 @@ ASSUMPTION: this proposed third amended complaint was allowed in. Reason: the Au
 
 Still not in hand: the plaintiffs' opposition brief of Sept 24, 2026; the motion to dismiss itself; any order.
 
+## What the complaint is missing (round five, 2026-12-07)
+
+Frank, 2026-12-07: "I want you to dig and find what their brief is MISSING. The officers in questions had been cited or disciplined in the past. The fact that it was not even called in, much less rendering aid. The fact the chase was in fact a traffic violation, not part of some undercover sting operation. And ANY laws that pertain to backing off high-speed pursuits over traffic infractions. And ANY laws of police chases that endanger the public."
+
+Method: read the Florida statutes at www.flsenate.gov (2026 edition), then searched the complaint text for each statute, name and fact.
+
+Already in the complaint (so not missing): the officers' discipline histories (paragraphs 89 to 96); not calling it in and not rendering aid (30 to 35, 42, Counts II and XXIV); the traffic infraction basis (21, 23); department pursuit policy III-25 and its forcible felony limit (38, 43).
+
+Florida law read at source, VERIFIED:
+- 316.072(5)(b) and (c): a police driver "in the pursuit of an actual or suspected violator" may exceed the speed limit "so long as the driver does not endanger life or property". The privilege does not relieve "the duty to drive with due regard for the safety of all persons" or protect "from the consequences of his or her reckless disregard for the safety of others."
+- 316.126(5): same due regard duty.
+- 316.027(2)(c): "The driver of a vehicle involved in a crash" resulting in death "shall immediately stop" and remain. This is the statute the three drivers are charged under.
+- 316.062(1) and (2): that driver "shall render to any person injured in the crash reasonable assistance" and, if no officer is present, "shall forthwith report the crash to the nearest office of a duly authorized police authority."
+- 768.28(9)(d): the agency is not liable for harm caused by a fleeing driver only if all three hold: the pursuit was not "so reckless or wanting in care as to constitute disregard of human life"; the officer reasonably believed the person "has committed a forcible felony as defined in s. 776.08"; and the pursuit followed a written policy on which the officer was trained.
+- 776.08: forcible felony list. A window tint infraction is not on it.
+- 768.28(9)(a): the city is "not liable in tort" for acts "committed in bad faith or with malicious purpose or in a manner exhibiting wanton and willful disregard". Officers are personally liable only for exactly that conduct.
+- 316.1935(2): fleeing and eluding is defined by a marked patrol vehicle "with siren and lights activated".
+- 838.022: official misconduct includes "concealing, covering up" an official record and "obstructing, delaying, or preventing the communication of information relating to the commission of a felony".
+
+No Florida statute read here orders police to stop chasing over a traffic infraction. The limits are: the due regard duty, the loss of the 768.28(9)(d) protection, and the department's own policy. No federal statute on point was found. NOT FOUND, looked in: Florida Statutes chapters 316 and 768 sections listed above; U.S. Code sections 1983 and 1985 only.
+
+Search of the complaint text (count of matches):
+- 316.027: 0. 316.062: 0. 316.072: 0. 316.126: 0. "due regard": 0.
+- 768.28(9)(d) or its three conditions: 0 as a cited section ("forcible felony" appears 16 times, tied to department policy, not to the statute).
+- Maroto (the patrol officer who declined to chase): 0. Varela: 0. "shooting": 0. "armed robbery": 0.
+- Dunleavy: 1 (only inside the quoted affidavit, on officers resuming duties). His statement "They went out of their way not to tell me anything": 0.
+- Three-hour delay before a supervisor knew: 0.
+- Insurance payout rise (under $900,000 to about $4.2 million, WLRN): 0.
+- City's answer that camera footage and pursuit reports "do not exist" (WPTV): 0.
+- Stripling's 2021 body camera remark: 0 as a quote (paragraph 62 alludes to accounts "contradicted by their own body worn camera footage").
+- Lights and sirens on July 30, 2024, on or off: not stated for this chase.
+- State-law counts against the officers personally: none.
+- Negligent infliction of emotional distress (in the first complaint per CBS12): 0 now.
+
+Gaps ranked (reasoning is ASSUMPTION unless marked):
+1. No Florida statute is cited for the duty to stop, render aid and report (316.027, 316.062). The complaint rests that duty on "Florida common law" and department policy. The statutes give a written, criminal-law duty for "the driver of a vehicle involved in a crash". Open legal question: whether a pursuing car that did not collide is "involved". The State Attorney charged on that basis. A judge denied one officer's motion to dismiss (EXCERPT, Palm Beach Post, not read).
+2. No citation of 316.072(5) or 768.28(9)(d). These are the Florida laws closest to "back off": due regard, and no agency protection unless a forcible felony was reasonably believed.
+3. No state-law claim against the officers personally. 768.28(9)(a) allows one for wanton and willful conduct, and the 768.28(5) cap is written for "the state or its agencies or subdivisions". The catch, VERIFIED in the text: the same conduct makes the city "not liable in tort". So pleading it against the officers risks the city's state-law liability. The complaint handles this by pleading in the alternative. Whether the lawyers left the personal state claims out on purpose: not known.
+4. The "solely a traffic infraction" framing leaves out what WPTV and WLRN report: officers wanted to interview the driver, and the car was tied to another man with five warrants. The defense will raise it. It can cut both ways. Wanting to interview someone is not grounds to arrest him, which supports "unrelated to the legitimate object of arrest".
+5. Maroto is not named. An officer on the spot judged there was "no reason" to chase. That goes to deliberation and to knowledge of policy.
+6. Dunleavy's statement and the three-hour gap are not used. They go to the agreement to conceal, which the conspiracy counts need.
+7. Nothing says whether lights and sirens were on. If they were off, the 316.072 privilege question and the "arrest" purpose both weaken for the officers. Not known either way.
+8. The insurance payout figures are not used for the custom claim against the city.
+9. The city's "records do not exist" answer is not used.
+
+Leads not read at source:
+- City of Pinellas Park v. Brown, 604 So. 2d 1222 (Fla. 1992). EXCERPT: Florida Supreme Court recognized a police duty of care to bystanders in high-speed chases; described as a plurality. Florida court sites are not on the allowed list.
+- White v. Lemacks (11th Cir. 1999) and Waddell v. Hendry County Sheriff's Office (11th Cir. 2003). EXCERPT: the Eleventh Circuit does not use the "state-created danger" doctrine; the test is conduct "arbitrary or conscience shocking". Not read.
+- The motion to dismiss, the opposition brief and any order. These may already answer some of the gaps above.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.

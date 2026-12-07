@@ -19,3 +19,4 @@ Each entry carries: the problem in one line, its file in problems/, status, the 
 - Waiting on: Frank to say what he wants done with the case. 15 news stories read on 2026-12-07. No court record read.
 - 2026-12-07 later: case law read at source on govinfo (1983, Lewis, DeShaney, Monell, Canton, Newport, Howlett, Pearson, Ziglar, Ellis). Florida cap statute and Eleventh Circuit cases not read: sites not allowed. Waiting on Frank to add www.leg.state.fl.us, www.flsenate.gov, media.ca11.uscourts.gov.
 - 2026-12-07 later: Frank uploaded the proposed third amended complaint (Doc 67-1). Read and recorded. Still missing: the plaintiffs' opposition brief (Sept 24, 2026), the motion to dismiss, any ruling.
+- 2026-12-07 later: gap analysis of the complaint done against Florida statutes read at source. Nine gaps listed in the problem file. Waiting on Frank: what to do with them; opposition brief and motion still not in hand.
