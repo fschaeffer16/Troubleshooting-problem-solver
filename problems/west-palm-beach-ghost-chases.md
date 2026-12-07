@@ -690,6 +690,21 @@ Saved as problems/evidence/sd-fla-local-rules-revised-2021-12-01.pdf (125 pages,
 - Rule 7.1(c)(1): "No further or additional memoranda of law shall be filed and served without prior leave of Court."
 - Limit: this is the 2021 edition. Whether a later edition changed either rule: not checked. D.E. 104 was filed under Rule 7.8 on Dec. 2, 2026, so the rule is still in use.
 
+### Page two of the lawyer PDF, and two items from Frank (2026-12-07)
+
+Frank, 2026-12-07: "Yes add the second page - make sure it is all new information, cited, that supports or enhances their argument". Page two added to documents/soakai-and-the-rule-7-8-window.pdf: conspiracy counts (three answers to D.E. 93) and the victims' rights.
+
+New points found while building it, VERIFIED at source:
+- D.E. 70 paragraph 35: eleven minutes after the crash Danielovich and Stedfelt made a traffic stop and "activated their body worn cameras, communicated with Dispatch by radio, and properly documented the stop", "having activated none of that equipment at any point during the pursuit." This answers the reply's "A covert unit operating covertly is the independent explanation" (D.E. 93 at 8).
+- Grider, slip op. 38: the exception question was whether the case involved "evidence of conduct constituting a criminal conspiracy in violation of the federal criminal code." The word "charged" is not in that passage. The reply (D.E. 93 at 9) says Grider declined the exception where "no criminal conspiracy has been charged".
+- Grider, slip op. 37 n.34: "this is a § 1983 case where conspiracy is not a required element, and Plaintiffs' claims may proceed against the police officers if they violated constitutional rights, even if no conspiracy is shown."
+- D.E. 93 at 9 shows the plaintiffs' response (D.E. 86, not seen) already argued the personal-stake exception, McAndrew, 18 U.S.C. 241 and Abbasi.
+- Soakai second holding, slip op. 27: "an officer's inaction—such as failing to provide aid—can violate the Due Process Clause if the officer previously put another in danger, even if the officer's earlier danger-creating conduct served legitimate law enforcement objectives."
+
+Frank's screenshot of the WLRN payouts chart (2026-12-07), read: "from less than $900,000 in the two years before GHOST, to roughly $4.2 million in the three years after GHOST"; bars labeled $1.5M (2020), $1.2M (2021), $1.5M (2022); source line: city law enforcement liability sheet via public records request, organized by Corvel. Matches the saved WLRN Jan. 16, 2026 story. Put on page two as notice evidence, with the Connick limit. This reverses the earlier "set aside" of the payout figures only to that extent.
+
+Frank, 2026-12-07: "the city already offered 3M settlement and the family rejected it" and "you do not need a source. that is information I have". Recorded as Frank's information. No published report found (one web search, no result). Not placed in the PDF. ASSUMPTION on meaning: an offer ten times the $300,000 state cap suggests the city sees exposure beyond the state claims.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
