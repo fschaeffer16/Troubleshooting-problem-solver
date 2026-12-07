@@ -20,3 +20,8 @@ Every ruling Frank makes, dated, in his words.
 ## 2026-11-18
 
 - On checking SEC filings: "Skip the SEC test for now"
+
+## 2026-12-07
+
+- On the West Palm Beach document: "Build the PDF now with all of this. Make sure it is visual, cited and accurate"
+- On which arguments go in it: "Also, make sure these are not weak arguments that the plantiff attorneys likely saw and dismissed and not helping their case. I want to make sure you really dug into the federal case law that supports keeping the case in federal court"

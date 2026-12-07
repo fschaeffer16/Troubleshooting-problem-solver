@@ -484,6 +484,26 @@ Passages that can be used (VERIFIED, quoted):
 
 Reading (ASSUMPTION): the officers' defense to conspiracy is that going dark needed no agreement because it was how the unit ordinarily worked. That is the custom the city counts need, stated by the officers' own counsel. Whether a statement in a brief binds a party as an admission: not checked. Whether an adverse inference from invoking the Fifth Amendment is allowed in a civil case in this circuit: not checked.
 
+## Stress test and PDF (2026-12-07)
+
+Frank's order: "Build the PDF now with all of this. Make sure it is visual, cited and accurate". Then: "make sure these are not weak arguments that the plantiff attorneys likely saw and dismissed and not helping their case."
+
+Delivered: documents/west-palm-beach-federal-court-arguments.pdf.
+
+Checks run:
+- VERIFIED: D.E. 70 (filed complaint, a scan) read by OCR. Paragraph numbers match D.E. 67-1.
+- VERIFIED: Collins v. City of Harker Heights, 503 U.S. 115 (1992), at govinfo: "proper analysis requires us to separate two different issues when a § 1983 claim is asserted against a municipality: (1) whether plaintiff's harm was caused by a constitutional violation, and (2) if so, whether the city is responsible for that violation."
+- VERIFIED: Hughes v. Locure: "conduct may be very bad (and, in fact, shock the conscience), but the state of the law may leave it insufficiently clear that the conduct violates the constitution. In such cases, as here, the defense of qualified immunity applies."
+- VERIFIED: 28 U.S.C. 1367(c)(3).
+
+Result (ASSUMPTION, reasoning from the sources above):
+- Kept, usable without amendment: (1) city claim survives officer immunity (Owen, Collins, Barnett, Hughes), limited by Heller if no violation is found at all; (2) officers' own "covert unit operating covertly" argument as proof of custom (Praprotnik); (3) the City monitored Danielovich and not Etienne or Rekdahl (Pembaur; complaint 93, 318, 319); (4) impunity as the causal link (Bryan County, Canton; complaint 62, 91 to 96).
+- Conditional, need documents and leave to amend: the 2023 policy sentence; tracking data not acted on.
+- Set aside: Etienne's own knowledge in his counts (deliberate indifference, foreclosed for officers); 2021 aid versus 2024 flight (post-crash conduct, DeShaney); the "interview the driver" motive (gives the officers a law enforcement purpose); insurance payouts and unit results (Connick).
+- Conspiracy counts are the weakest federal claims (Grider).
+- Main risk: if the court finds no violation pleaded under Lewis, the city federal counts fall too and 1367(c)(3) allows remand of the state claims.
+- NOT CHECKED: Trigalet, Rooney, Fagan, Cantrell, Helseth, Gaillard, Nix (cited by the parties or in Barnett, not read). No Eleventh Circuit adoption of the Fagan rule found.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
