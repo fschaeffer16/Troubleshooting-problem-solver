@@ -404,6 +404,16 @@ VERIFIED, FBI Crime Data Explorer, agency West Palm Beach Police Department (ORI
 - What it shows: the drop from 27 to 17 came in 2019, before GHOST started. With GHOST running: 18, 19, 26, 14. After the July 2024 crash and the unit's end: 11 and 11. The exact date GHOST was disbanded is not checked.
 - What it does not show: cause. One crime type, small numbers, national swings in the same years. Shootings, robberies and gun seizures not pulled.
 
+## Records, the tag and the clerk's site (round fourteen, 2026-12-07)
+
+Frank's words: "The city says pursuit records 'do not exist'. Does this not show a violation of the victim's civil rights?", "why was the tag switched after the fact?", "Try the Palm Beach County clerk's site for the arrest affidavits", and "Either someone was not watching the data live, or they were negligent - either way it is a failure of oversight. Plus aren't they saying the data does not exist? How is that not the city trying to cover up its own responsibility?"
+
+- What the city said does not exist (VERIFIED, WPTV): "footage from the officers' body-worn cameras, dashboard-mounted cameras and post-pursuit written reports". It did not say tracking data does not exist. The State Attorney's affidavit, quoted in complaint paragraph 29: "The AVL data shows the speed of the marked Ford police vehicle went as high as 119 mph" and "The records indicate the two Dodges were traveling in close proximity of the marked Ford and the Kia". So location records existed and reached prosecutors. What kind of records covered the two Dodges is not stated.
+- Not checked: whether anyone at the city watched tracking data live, whether any speed alert existed, whether the unmarked cars had the same tracker.
+- Tag (complaint paragraph 36, an allegation): both unmarked cars carried unregistered tags not assigned to them; the Ram's tag was changed between the crash and 12:56 a.m. July 31, 2024; the unregistered tag was later found inside the Ram by a State Attorney investigator. Who changed it and why: NOT FOUND. The tag swap is not listed in the conspiracy counts.
+- Clerk's site: BLOCKED by the environment (proxy 403): www.mypalmbeachclerk.com, appsgp.mypalmbeachclerk.com, applications.mypalmbeachclerk.com, www.sa15.org, www.bbfl.us. Host names for the clerk's case search are from memory, not confirmed.
+- Law not read: Eleventh Circuit access-to-courts claims; spoliation.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
