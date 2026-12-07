@@ -587,6 +587,8 @@ Frank: "So you have not found any federal cases that went forward and results in
 - State-law settlements found by search (not federal civil rights): Durham $2.25 million; Indianapolis $450,000; Fort Worth $250,000.
 - ASSUMPTION: the money in these cases comes by settlement once the case survives dismissal and immunity, not by verdict.
 
+- Frank, 2026-12-07: "The off-duty one only counts if anyone chasing was off-duty". Agreed. Browder (off-duty sergeant, no chase) is not a factual match: the affidavit says all seven were "working the evening shift", and Danielovich, Etienne and Rekdahl admit acting within the course and scope of employment. Browder is dropped from the list of comparable cases. Same for Dean and Flores (on-duty officers speeding, no pursuit) and Rooney. Comparable set is now pursuits that hurt bystanders: Soakai, Checki, Perez, Helseth, Trigalet, Ellis, Sauers.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
