@@ -504,6 +504,31 @@ Result (ASSUMPTION, reasoning from the sources above):
 - Main risk: if the court finds no violation pleaded under Lewis, the city federal counts fall too and 1367(c)(3) allows remand of the state claims.
 - NOT CHECKED: Trigalet, Rooney, Fagan, Cantrell, Helseth, Gaillard, Nix (cited by the parties or in Barnett, not read). No Eleventh Circuit adoption of the Fagan rule found.
 
+## Round seventeen: the seven unread cases, a federal hook, victims' rights (2026-12-07)
+
+Frank: "Read the seven cases you did not check. And Dig for a clear cut reason to keep this in federal court. The officer's immunity does not trump the victims civil rights. You also need to dig more into the rights of the victims in this case"
+
+Four read in full at media.ca11.uscourts.gov, saved in problems/evidence/cases/:
+- VERIFIED Cantrell v. McClure, No. 18-12516 (11th Cir. Mar. 5, 2020), unpublished. A tackle case, not a pursuit of a bystander. Court found no violation at step one ("Cantrell has failed to establish that a constitutional violation took place") and also no clearly established law. City dismissed "Because McClure's use of force did not constitute a violation of a clearly established constitutional right", citing Knight and Heller: "There can be no policy-based liability or supervisory liability when there is no underlying constitutional violation." It does not hold that officer immunity alone frees a city.
+- VERIFIED Rooney v. Watson, No. 95-2255 (11th Cir. Dec. 26, 1996), published. Deputy at 82 mph, no pursuit, no emergency, no lights. Held gross negligence "does not transform a state tort claim into a constitutional deprivation". "an inquiry into a governmental entity's custom or policy is relevant only when a constitutional deprivation has occurred." Federal claims gone, district court declined the state claims. Binding and against the plaintiffs if no violation is found.
+- VERIFIED Gaillard v. Commins, No. 13-11442 (11th Cir. Apr. 7, 2014), unpublished. Officer struck a fleeing suspect with his car. Decided at summary judgment, after discovery, with video. The Lewis purpose theory "may have legal merit in the abstract" but "no evidence here would allow a jury to conclude that Officer Commins intended to hit Gaillard only to hurt him". Also: a policy violation does not take an officer outside his discretionary function. The victim was the suspect, not a bystander.
+- VERIFIED Nix v. Franklin County School District, No. 02-11437 (11th Cir. Nov. 19, 2002), published. School electrocution. Deliberate indifference in a non-custodial setting did not shock the conscience. Quotes Lewis: acts "intended to injure in some way unjustifiable by any government interest" are those "most likely to rise to the conscience-shocking level."
+
+Three not read, sites blocked (CONNECT 403): Trigalet v. City of Tulsa (10th Cir. 2001, No. 98-5261), Helseth v. Burch (8th Cir. 2001 en banc), Fagan v. City of Vineland (3d Cir. 1994 en banc). Sites requested from Frank.
+
+New findings:
+- VERIFIED Lewis, 523 U.S. at 855: "They had done nothing to cause Willard's high-speed driving in the first place" and "the officer's instinct was to do his job as a law enforcement officer, not to induce Willard's lawlessness, or to terrorize, cause harm, or kill." The words "terrorize" and "induce" appear in none of: the complaint, D.E. 78, 79, 93, 104 (grep counts all zero). Complaint 24 pleads the driver said the cars tried to cut him off and the pickup tried to hit him; complaint 29 quotes him fleeing "out of fear".
+- VERIFIED Owen, 445 U.S. at 651 to 652: "many victims of municipal malfeasance would be left remediless if the city were also allowed to assert a good-faith defense. Unless countervailing considerations counsel otherwise, the injustice of such a result should not be tolerated." And section 1983 is meant "to serve as a deterrent against future constitutional deprivations"; city liability "should create an incentive for officials ... to err on the side of protecting citizens' constitutional rights." Owen is cited in none of the five filings (grep).
+- VERIFIED Rule 9(b) ("Malice, intent, knowledge, and other conditions of a person's mind may be alleged generally") was already argued by the plaintiffs and answered in D.E. 93 with Iqbal. Not a new point.
+- VERIFIED Carnegie-Mellon v. Cohill, 484 U.S. 343: "in the usual case in which all federal-law claims are eliminated before trial, the balance of factors ... will point toward declining to exercise jurisdiction over the remaining state-law claims." Against the plaintiffs: if every federal count falls, remand is the norm.
+- VERIFIED Christopher v. Harbury, 536 U.S. 403: a cover-up claim (denial of access to courts) must identify a lost underlying claim and a remedy not available otherwise. The families did sue, so this route looks closed. ASSUMPTION as to the application.
+
+Victims' rights, at source:
+- VERIFIED 18 U.S.C. 242: willful deprivation of rights under color of law is a federal crime; "if death results" the penalty is up to life. Only the Justice Department can bring it. NOT CHECKED whether any federal inquiry exists.
+- VERIFIED Florida Constitution, Art. I, s. 16(b) and (e): next of kin of a homicide victim are victims. Rights in the criminal cases include notice, to be heard at plea and sentencing, to confer with the prosecutor on any plea, "full and timely restitution in every case and from each convicted offender", and proceedings "free from unreasonable delay".
+
+Conclusion (ASSUMPTION, reasoning): no guaranteed route exists. The cleanest is two steps: (1) Lewis's own list of improper purposes, applied to complaint 24 and 29, to get a violation found at the pleading stage; (2) Owen, so that officer immunity cannot free the city. Rooney and Cantrell confirm the claim against the city dies if step one fails.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
