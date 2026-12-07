@@ -618,6 +618,19 @@ Frank, 2026-12-07: "Check to see if California has caps on state court awards".
 - NOT FOUND: any general dollar cap on what a California city pays, like Florida's 768.28(5). Looked in: two web searches. Statute not read, so this is not settled.
 - Not checked: whether the Soakai family pleaded state claims, whether Oakland met 17004.7, the current wording of 17004.7.
 
+### California Vehicle Code 17004.7, read from Frank's upload (2026-12-07)
+
+Saved as problems/evidence/california-vehicle-code-17004-7.pdf (State of California authenticated copy, 3 pages). VERIFIED, read in full:
+
+- (a) "The immunity provided by this section is in addition to any other immunity provided by law."
+- (b)(1) An agency that adopts a written pursuit policy and trains on it yearly "is immune from liability for civil damages for personal injury to or death of any person ... resulting from the collision of a vehicle being operated by an actual or suspected violator of the law who is being ... pursued in a motor vehicle by a peace officer employed by the public entity."
+- It is an immunity, not a dollar cap. No dollar figure appears in the section.
+- (c) Minimum contents of a policy: when to start a pursuit; number of units; (3) "communication procedures to be followed during a pursuit"; (4) "the role of the supervisor in managing and controlling a pursuit ... and when to terminate"; (7) speed factors; (9) when to end, including "(H) Procedures when an offender is identified and may be apprehended at a later time"; (12) "Reporting and postpursuit analysis ... Establish procedures for written postpursuit review and followup."
+- (f) Whether an agency complied "is a question of law for the court."
+- Fit to Soakai: the suspect's car hit the bystanders, which is the collision the section covers. Whether Oakland qualified: not checked.
+- Use for the West Palm Beach oversight point: this is one state's written list of what a pursuit policy must hold. It is California law, not Florida law, so it is a benchmark only.
+- Still not read: Government Code 815 and 818, Vehicle Code 17001 and 17004 at source. Cap question still open.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
