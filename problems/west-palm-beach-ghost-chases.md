@@ -378,6 +378,32 @@ Corrupt-motive theory, tested against what is in hand:
 - What would test it: the Internal Affairs file IA 24-005; the officers' statements; phone and GPS records; the April 9 body camera footage and reports; Copeland's full statement; any tie between the officers and Varela. None in hand.
 - Pleading rule not yet read at source: Federal Rule of Civil Procedure 11(b)(3) (factual claims need evidentiary support or a likely prospect of it after discovery).
 
+## FBI homicide counts for West Palm Beach (round thirteen, 2026-12-07)
+
+Frank added the three sites. www.fdle.state.fl.us refuses automated visits (403 from the site). ucr.fbi.gov and cde.ucr.cjis.gov open.
+
+VERIFIED, FBI Crime Data Explorer, agency West Palm Beach Police Department (ORI FL0500800), monthly homicide counts summed by year, all 12 months present each year. Source: https://cde.ucr.cjis.gov/LATEST/summarized/agency/FL0500800/homicide?from=01-2015&to=12-2025&type=counts
+
+| Year | Homicides | Cleared (as reported that year) | Rate per 100,000 | U.S. rate |
+|---|---|---|---|---|
+| 2015 | 22 | 4 | 21.0 | 5.0 |
+| 2016 | 10 | 3 | 9.3 | 5.4 |
+| 2017 | 25 | 7 | 22.8 | 5.4 |
+| 2018 | 27 | 6 | 24.2 | 5.2 |
+| 2019 | 17 | 7 | 15.1 | 5.3 |
+| 2020 | 18 | 7 | 15.9 | 6.8 |
+| 2021 | 19 | 2 | 16.7 | 6.9 |
+| 2022 | 26 | 5 | 22.1 | 6.9 |
+| 2023 | 14 | 2 | 11.4 | 6.1 |
+| 2024 | 11 | 5 | 8.7 | 5.2 |
+| 2025 | 11 | 5 | 8.5 | 4.4 |
+
+- Cross-check VERIFIED: FBI Crime in the U.S. Table 8, Florida: 27 in 2018 and 17 in 2019 (https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/table-8/table-8-state-cuts/florida.xls and the 2018 equivalent). Same numbers.
+- Conflict: the department told WPTV 19 for 2019; the FBI shows 17. Not settled.
+- Rates are the sum of the FBI's monthly rates. Florida's statewide figures for 2021 are not usable (about half the state reported that year).
+- What it shows: the drop from 27 to 17 came in 2019, before GHOST started. With GHOST running: 18, 19, 26, 14. After the July 2024 crash and the unit's end: 11 and 11. The exact date GHOST was disbanded is not checked.
+- What it does not show: cause. One crime type, small numbers, national swings in the same years. Shootings, robberies and gun seizures not pulled.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.

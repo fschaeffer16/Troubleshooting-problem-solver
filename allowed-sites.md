@@ -48,6 +48,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | business.google.com | baseline | yes | On the list before 2026-11-17 |
 | busplanner.com | baseline | yes | On the list before 2026-11-17 |
 | cbs12.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
+| cde.ucr.cjis.gov | swap | yes | FBI Crime Data Explorer. Opens. West Palm Beach case. Added by Frank 2026-12-07 |
 | cdn.fldoe.org | baseline | yes | On the list before 2026-11-17 |
 | www.cisa.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | www.clinicaltrials.gov | baseline | yes | On the list before 2026-11-17 |
@@ -83,6 +84,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.facebook.com | baseline | yes | On the list before 2026-11-17 |
 | www.fbi.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | www.fda.gov | baseline | yes | On the list before 2026-11-17 |
+| www.fdle.state.fl.us | swap | yes | Florida crime data. Refuses automated visits (403). West Palm Beach case. Added by Frank 2026-12-07 |
 | www.federalregister.gov | baseline | yes | On the list before 2026-11-17 |
 | www.flasha.org | swap | yes | Found on the list 2026-12-07. Not requested by this thread. Purpose not known |
 | www.fldoe.org | baseline | yes | On the list before 2026-11-17 |
@@ -172,6 +174,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | touchchatapp.com | baseline | yes | On the list before 2026-11-17 |
 | trends.google.com | baseline | yes | On the list before 2026-11-17 |
 | www.twilio.com | baseline | yes | On the list before 2026-11-17 |
+| ucr.fbi.gov | swap | yes | FBI Crime in the U.S. tables. Opens. West Palm Beach case. Added by Frank 2026-12-07 |
 | uk.tobiidynavox.com | baseline | yes | On the list before 2026-11-17 |
 | uptimeinstitute.com | swap | yes | Tech outages problem. Added by Frank 2026-11-17. Refused shell download (403) |
 | us.tobiidynavox.com | baseline | yes | On the list before 2026-11-17 |
@@ -227,3 +230,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-12-07: Frank added library.law.fsu.edu (Florida Supreme Court records, West Palm Beach case). Confirmed by download test. Not yet placed in the sorted table; settings not re-read.
 - 2026-12-07: Frank added www.wpb.org (city audit reports, West Palm Beach case). Confirmed by download test. Settings not re-read; header counts stale.
 - 2026-12-07: the thread asked Frank to add www.fdle.state.fl.us, ucr.fbi.gov and cde.ucr.cjis.gov (homicide counts, West Palm Beach case). Not yet added.
+- 2026-12-07: Frank added www.fdle.state.fl.us, ucr.fbi.gov and cde.ucr.cjis.gov. Two open; FDLE refuses automated visits. Settings not re-read; header counts stale.
