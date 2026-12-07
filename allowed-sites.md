@@ -233,3 +233,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-12-07: Frank added www.fdle.state.fl.us, ucr.fbi.gov and cde.ucr.cjis.gov. Two open; FDLE refuses automated visits. Settings not re-read; header counts stale.
 - 2026-12-07: the thread asked Frank to add www.mypalmbeachclerk.com, appsgp.mypalmbeachclerk.com and www.sa15.org (arrest affidavits, West Palm Beach case). Not yet added.
 - 2026-12-07: Frank added www.mypalmbeachclerk.com (refuses automated visits), appsgp.mypalmbeachclerk.com (opens; search behind reCAPTCHA) and www.sa15.org (redirects to sa15.org, not allowed). Asked for sa15.org. Rows not yet placed in the table; settings not re-read.
+- 2026-12-07: storage.courtlistener.com found open by download test (added by Frank at some point today; settings not re-read). Row not yet placed in the table.

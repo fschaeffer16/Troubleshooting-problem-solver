@@ -451,6 +451,22 @@ Check of each item (complaint word searches run this round):
 11. Maroto declined to chase. Real gap: 0 hits. No case on point; a fact going to obviousness.
 Not read: the plaintiffs' opposition brief. Page pinpoints not confirmed except Lewis 836.
 
+## The court filings (round fifteen, 2026-12-07)
+
+Frank's words: "Do you have access to their filings to confirm the gaps and even suggest where these could go in an amended brief?"
+
+- storage.courtlistener.com now opens (Frank added it; not confirmed in settings). Pattern: https://storage.courtlistener.com/recap/gov.uscourts.flsd.702922/gov.uscourts.flsd.702922.<entry>.0.pdf. Entries 1 to 130 tested. Available: 1, 3, 6, 7, 10, 15, 17, 21, 27, 28, 31, 35, 36, 38, 42, 49, 50, 56, 62, 64, 67, 70, 75, 77, 78, 79, 80, 87, 93, 101, 103, 104. All downloaded.
+- NOT in the archive: D.E. 86, the plaintiffs' response to the officers' motion; the plaintiffs' response to the city's motion; D.E. 69, the order on amendment; any ruling.
+- Saved in problems/evidence/: D.E. 78 (city's motion to dismiss, Aug. 14, 2026, 34 pages), D.E. 79 (officers' motion, 21 pages), D.E. 93 (officers' reply, Sept. 23, 2026, 12 pages), D.E. 104 (plaintiffs' supplemental authority, Dec. 2, 2026).
+- VERIFIED: the third amended complaint was filed as D.E. 70 on July 21, 2026 (157 pages). Paragraph numbers differ slightly from the proposed copy (D.E. 67-1) used so far: the reply cites the conspiracy agreement at D.E. 70 paragraph 255; the proposed copy has it at 260. All paragraph cites in this file are to 67-1 unless marked.
+- VERIFIED: the case number now ends -JTK (documents 101 and 103), so the case moved from Judge Cannon to Judge Kuntz.
+- VERIFIED (D.E. 93, quoting D.E. 69): the court granted "one final opportunity to amend" and ordered "[n]o further amendments by Plaintiffs will be authorized". The officers ask for dismissal with prejudice and cite Rosenberg v. Gould (11th Cir. 2009) that a request to amend inside an opposition brief "has not been raised properly".
+- What the officers argue (D.E. 79, 93): Lewis purpose test; the plaintiffs' purpose case "can be reduced to" paragraph 24 (cutting off, "trying to hit him"), which is force aimed at stopping the suspect (Helseth v. Burch, 8th Cir. en banc; Gaillard v. Commins, 11th Cir. 2014 unpublished); the Lewis standard is the same for bystanders; policy violations show "how they pursued", "nothing about why"; "the only 'why' the TAC pleads with facts is that Copeland fled from a traffic stop"; post-crash conduct cannot "retroactively supply a purpose"; Hughes v. Locure for qualified immunity; passengers did nothing; conspiracy: the response "concedes the conspiracy counts stand or fall with the underlying constitutional claims", agreement pleaded "either explicitly or implicitly" with no time or place, the intracorporate doctrine (Grider, Dickerson, McAndrew), no conspiracy charged, and Abbasi gives immunity because the law is open.
+- What the reply shows the plaintiffs argued in D.E. 86: purpose inferred from the manner of pursuit and the post-crash departure ("was never about arrest"); "deliberation-rich" alternative; "joint participation" for passengers; Spencer v. City of West Palm Beach; the "independent personal stake" exception, pleaded for Etienne and Rekdahl as avoiding discipline; 18 U.S.C. 241; Abbasi.
+- What the city argues (D.E. 78): no underlying violation so no Monell claim (Cantrell v. McClure, 11th Cir. 2020 unpublished); no prior "purpose to cause harm" pursuits pleaded; the Chief is not the final policymaker; sovereign immunity under 768.28(9)(a) on the state counts; public duty doctrine. "Heller", "Barnett", "1367": 0 hits in D.E. 78.
+- D.E. 104 (plaintiffs, Dec. 2, 2026): cites Perez v. City of Sweetwater (S.D. Fla. 2016) and City of New Port Richey v. Lamko (Fla. 2d DCA 2023) and relies on 768.28(9)(d). So the earlier "no cite to 768.28(9)(d)" gap is now covered in briefing. Barnett v. MacArthur and Fagan: 0 hits in any filing in hand.
+- Effect on the shortlist: an amended complaint is closed off by D.E. 69 unless the court allows it. New law can still go in by a notice of supplemental authority under Local Rule 7.8, as the plaintiffs did on Dec. 2. New facts cannot go in that way. Local Rule 7.8 itself not read.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
