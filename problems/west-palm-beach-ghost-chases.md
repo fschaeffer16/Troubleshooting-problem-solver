@@ -203,6 +203,19 @@ Leads not read at source:
 - White v. Lemacks (11th Cir. 1999) and Waddell v. Hendry County Sheriff's Office (11th Cir. 2003). EXCERPT: the Eleventh Circuit does not use the "state-created danger" doctrine; the test is conduct "arbitrary or conscience shocking". Not read.
 - The motion to dismiss, the opposition brief and any order. These may already answer some of the gaps above.
 
+Round six, 2026-12-07, after Frank added library.law.fsu.edu (opens with plain curl):
+
+- City of Pinellas Park v. Brown, 604 So. 2d 1222 (Fla. July 23, 1992), read in full at https://library.law.fsu.edu/Digital-Collections/flsupct/dockets/75721/op-75721.pdf. VERIFIED.
+  - Facts: a driver ran a red light. Up to twenty police cars chased him 25 miles at 80 to 120 mph. He hit a car and killed two sisters. Deputies ignored a policy and an order to stop.
+  - Held: police owe a duty of care to bystanders. "What the police may not do is themselves needlessly exacerbate the danger to the public." The method of a chase is "not immune from liability if accomplished in a manner contrary to reason and public safety." The duty exists "whether or not any hot-pursuit policy existed". Causation is for a jury even though the fleeing car, not a police car, did the killing: the driver "engaged in such reckless conduct primarily because he was being chased by police".
+  - Police "would have incurred no liability had they honored their departmental policies and discontinued pursuit".
+  - Vote: Kogan wrote; Barkett and Shaw concurred; Grimes concurred with an opinion; Overton, McDonald and Harding dissented. So 4 to 3.
+  - Use: this is state negligence law. It supports the Florida counts against the city (capped). It does not set the federal due process standard.
+  - The complaint does not cite it (0 matches for "Pinellas").
+
+Frank, 2026-12-07: "It is a federal case. Why does everything cited have to be JUST from the state of Florida"
+Answer given: it does not. The suit has two kinds of claims. The 30 federal counts run on federal law: Supreme Court cases bind, Eleventh Circuit cases bind, other circuits can persuade. The 14 Florida counts run on Florida law even in federal court. Waldron v. Spicher (read) says a right can be "clearly established" by the Supreme Court, the Eleventh Circuit, or the Florida Supreme Court.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
