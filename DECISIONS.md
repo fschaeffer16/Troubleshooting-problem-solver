@@ -28,3 +28,4 @@ Every ruling Frank makes, dated, in his words.
 - On more research after the PDF: "Read the seven cases you did not check. And Dig for a clear cut reason to keep this in federal court. The officer's immunity does not trump the victims civil rights. You also need to dig more into the rights of the victims in this case"
 - On the standard for this work: "You are here to prove you can find things a paralegal cannot"
 - On the scope of the case-law search: "Do I need you to read every chase case that reached Federal Court? Or, do I need you to filter the excessive speed and distance chases that resulted in the fatalities of those not involved.?"
+- 2026-12-07, Frank: "Build the one-page PDF for the lawyer focus on Soakai, the timeline to update the brief and then the rest after that". Built as documents/soakai-and-the-rule-7-8-window.pdf.
