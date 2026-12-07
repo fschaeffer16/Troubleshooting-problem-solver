@@ -339,6 +339,27 @@ Frank added www.wpb.org. Opened: the Internal Auditor's Office pages (home, Repo
 - NOT FOUND on the auditor's pages: the "2021 Special Investigations Audit" (complaint paragraphs 76 to 80, the declined body camera recommendation) and the 2021 "Santos and Santos" or "Stratified Policing" assessment. The reports page lists no audit by that name. Where the plaintiffs got it is not checked. This is the document the oversight claim leans on most.
 - Not checked: whether the city carried out the six agreed recommendations (no post-audit report for AUD20-05 is listed); Audit Committee minutes.
 
+## The unit's results and officers dismissed (round eleven, 2026-12-07)
+
+Frank's words: "Do we have anything that shows the productivity of this GHOST unit during the time it operated AND any history of any of its officers being dismissed for misconduct".
+
+Checked: WLRN Jan. 16, 2026 investigation reread; the complaint searched for "terminat", "fired", "resign", "arrests", "seiz", "statistic"; searches on WPTV, WPBF, CBS12 and the city site; five stories opened.
+
+Productivity:
+- NOT FOUND: any count of GHOST arrests, guns or drugs seized, cases cleared, or any evaluation of the unit. WLRN: the department told it GHOST had "no written objectives, training manuals or specific policies".
+- VERIFIED (WPTV, Jan. 24, 2020, https://www.wptv.com/news/region-c-palm-beach-county/west-palm-beach/contact-5-exclusive-west-palm-beach-police-roll-out-new-crime-fighting-unit-g-h-o-s-t): homicides were 27 in 2018 and 19 in 2019, a 29 percent drop. GHOST "quietly rolled out right before the new year", so that drop came before the unit. Sgt. Steven Mooney oversaw it. Adderley described it as enforcement plus community relations.
+- VERIFIED (WLRN): in September 2020 a city press release credited GHOST with a drop in homicides and shootings. WLRN notes crime fell across the country in 2020. The press release itself NOT FOUND on the city site.
+- Not checked: FBI or FDLE homicide counts for West Palm Beach for 2020 to 2024.
+
+Dismissals:
+- NOT FOUND: any GHOST officer dismissed for misconduct before the seven firings of June 2025. Only five of the seven were in GHOST.
+- VERIFIED (WLRN): Rekdahl was cleared and later promoted after the 2022 Ortiz stop, and suspended eight hours in May 2023 for damaging his cruiser three times in a year. Danielovich: supervisors learned of the Martin County hit-and-run investigation "and took no action". Etienne: no discipline after 2021 (complaint).
+- VERIFIED (WLRN, July 31, 2026): GHOST's captain, Dennis Wrobbel, fired for double-dipping, not for anything GHOST did.
+- Other department officers, not GHOST: Justice Feeley-Carim, probationary, fired after arrest for battery and false imprisonment (WPTV, Sept. 1, 2025); Travis Limauro, DUI arrest Dec. 2019 while already on leave (WPBF). The complaint says "at least one officer resigned" after the 2002 pursuit.
+- VERIFIED (WLRN): the seven were paid for 11 months on leave and about $150,000 in unused leave when fired. WPTV, Feb. 11, 2026: five commanders drew close to $1 million in a year on paid leave. Deputy Chief Tony Shearer told sheriff's investigators the captains were called "SEAL Team Six" and "if you try to openly complain about what they were doing, your career would be in danger".
+
+New fact for the Etienne argument (VERIFIED, WLRN, from the sheriff's report and body camera footage): after the 2021 crash Etienne "bolted out of his police cruiser towards the fiery wreck" and "tried to help the driver who was still alive". In 2024 he drove away. Not in the complaint (paragraphs 61 and 62 checked).
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
