@@ -285,6 +285,46 @@ What does carry Frank's point (ASSUMPTION, reasoning):
 - The internal affairs findings of June 23, 2025 are the city's own statements that policy was broken. Whether they come in as admissions or are kept out under Rule 407: not checked.
 - Weak points the city will press: Connick wants earlier similar constitutional violations, and most of the prior chases are pleaded as policy violations, not court findings of constitutional violations. Bryan County wants a tight causal link. Heller means the city claim still needs a constitutional violation by the officers, which brings back the purpose-to-harm question, though not qualified immunity.
 
+## The unit's record and Etienne's own knowledge (round nine, 2026-12-07)
+
+Frank's words: "Etienne kept in the unit, no discipline, after a chase that killed four ... has to be a violation of civil rights. You cannot just put a gang on the streets to chase gangs", "have you dug into more records about the unit itself and any other complains or chases that resulted in injury or death?", and "show me every potential gap in the plantiff's brief - especially in my argument that they Etienne knew he was involved in the chase that killed four people three years earlier and knew this one was bad and was evading responsibility for it".
+
+Checked: search pages of WPTV, WPBF, CBS12 and WLRN (ten searches), two extended web searches, and the stories below opened and read. The complaint text searched for "2021", "Etienne", knowledge and concealment words.
+
+New facts (VERIFIED as reported):
+- WLRN, Oct. 2, 2024 (https://www.wlrn.org/news-in-brief/2024-10-02/west-palm-beach-mayor-police-chief): Mayor Keith James fired Chief Adderley over "numerous financial improprieties". He said he was "disturbed" by two corruption investigations: the deadly crash and an officer accused of sexually assaulting a woman during a 911 call.
+- WLRN, July 31, 2026 (https://www.wlrn.org/law-justice/2026-07-31/double-dipping-west-palm-police-chief-firings): Chief Araujo fired Asst. Chief Tameca West, Maj. Michael Deighan and Captains Joseph Ahern, Dennis Wrobbel and Theodore Swiderski for "double-dipping". A 68-page Palm Beach County Sheriff's Office report says Adderley "was alerted numerous times" and failed to respond, and was often out of the office. Wrobbel was the GHOST captain (WLRN, Jan. 2026). WLRN: the "absentee leadership coincided with a pattern of forceful arrests and reckless chases" by GHOST. Adderley led the agency 2018 to 2024 and disbanded GHOST. The State Attorney and sheriff found no probable cause of a crime in the double-dipping.
+- WLRN, Sept. 10, 2025: Araujo plans a "cultural reset" with new recruits.
+- CBS12 (pursuit policy story, date not captured): the city's pursuit policy, revised May 2023, allows a chase only for a forcible felony or an immediate threat with supervisor approval, bars chases for traffic violations, and says officers cannot avoid accountability by calling a pursuit "monitoring," "tracking," "shadowing" or "following". Tampa Bay Times analysis: at least 40 pursuit deaths in Florida 2020 to 2024 (EXCERPT, Times not opened).
+- WPTV, June 5, 2025: policy requires body cameras on and a report from every officer in a pursuit. Affidavit: no camera, no report, no radio or phone call.
+- 2021 chase: WPTV and CBS12, May 13, 2022. Christopher Garrett Jr., 17, pleaded guilty to four counts of vehicular homicide and grand theft, 15 years. 109 mph through a red light (CBS12). CBS12: he "sped away from West Palm Beach police on the Beeline Highway just before the crash".
+- Earlier chases in the complaint now matched to news: May 4, 2019 (WPBF: carjacking suspects, brief chase, crash into two cars, no bystander hurt); July 20, 2019 (WPBF: driver hit an officer, a police car and a civilian car, no serious injuries); Aug. 27, 2020 (WPBF: stolen SUV hit an unmarked unit, gun thrown, "dozens of police units"). Also July 8, 2019 (WPBF: stolen car tied to robberies and a shooting, officer hurt in crash at the end), not in the complaint. All four began with felonies, not traffic stops. The two 2019 dates are before GHOST existed.
+- NOT FOUND: any other death or serious bystander injury from a GHOST or West Palm Beach police chase beyond 2021 and 2024; news coverage of the Jan. 5, 2023, 2012 or 2002 pursuits; the 2021 Special Investigations Audit, the March 29, 2022 audit or the 2021 "Santos and Santos" assessment as documents (the city site is not on the allowed list).
+
+What the complaint does with Etienne's 2021 chase (complaint text, checked):
+- Paragraphs 61 and 62 plead the 2021 chase, the two suits, the City Council settlement and "no discipline". They are written as notice to the city.
+- Paragraph 91 pleads Etienne's 2018 sustained pursuit violation (wrong way on I-95), remedial training "on the legal limits of vehicle pursuits conducted by a City Attorney on October 22, 2018", a 2020 body camera violation, and five pursuits and five accidents 2017 to 2023.
+- The counts against Etienne personally (Count IV, paragraphs 151 to 157, and his conspiracy count, paragraph 260) incorporate only paragraphs 1 to 63. So paragraph 91 is not part of any count against him. Only the city counts pull in paragraphs 1 to 109.
+- No paragraph says Etienne himself knew, from 2021, what a chase like this does, or that this knowledge was his motive to hide the chase. Words searched: "motive", "consciousness of guilt", "personally": 0 hits on this point.
+
+Gaps on Frank's Etienne argument (ASSUMPTION: reasoning from the cases read):
+1. Etienne's own knowledge is not pleaded. 2021 is used against the city only.
+2. Paragraph 91 is left out of the counts against him.
+3. The 2018 training by a City Attorney on pursuit law is not used to show he knew the rule.
+4. Motive is missing. The complaint says the chase was hidden. It does not say why Etienne in particular had reason to hide it: a second fatal chase.
+5. The cover-up is not tied to before the crash. Cameras off, no radio and the unrecorded channel happened before impact. That timing is what answers "a cover-up after the fact did not cause the deaths".
+6. The complaint pleads "knew, or reasonably should have known" the victims were hurt. That is negligence wording inside an intent claim.
+7. No fallback for Etienne on deliberate indifference built on his actual knowledge. The alternative paragraph 154 says "known and obvious risk" but gives no fact for "known".
+8. Federal Rule of Evidence 404(b)(2), read at govinfo: other acts "may be admissible for another purpose, such as proving motive, opportunity, intent, preparation, plan, knowledge ... absence of mistake". This is the route for the 2021 and 2018 facts against him. Not mentioned (a complaint does not have to cite it).
+
+Weak points in the argument itself:
+- No discipline in 2021 cuts both ways. The city can say he was never found at fault, and that officers said they stopped 3.5 miles short. The plaintiffs can say he learned that nothing happens.
+- Knowing the risk is deliberate indifference. In the Eleventh Circuit that has not been enough against an officer in a chase (Hughes v. Locure, 2026). His knowledge helps most as proof the chase was planned and hidden from the start, which supports "purpose" and "deliberation was practical".
+- Evading responsibility after the crash is not itself the constitutional violation (DeShaney: no duty to aid). It is evidence of state of mind and of the agreement.
+- 2021 was a stolen car and a known juvenile. 2024 was a traffic stop. Different facts; the defense will say so.
+
+Not checked: the plaintiffs' Sept. 24, 2026 opposition brief. Any of these gaps may be filled there.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.

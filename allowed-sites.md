@@ -115,6 +115,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | lingraphica.com | baseline | yes | On the list before 2026-11-17 |
 | www.lingraphica.com | baseline | yes | On the list before 2026-11-17 |
 | link.springer.com | baseline | yes | On the list before 2026-11-17 |
+| library.law.fsu.edu | swap | yes | Florida Supreme Court records. West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | media.ca11.uscourts.gov | swap | yes | Eleventh Circuit opinions. West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | minspeak.com | baseline | yes | On the list before 2026-11-17 |
 | www.mycoughdrop.com | baseline | yes | On the list before 2026-11-17 |
