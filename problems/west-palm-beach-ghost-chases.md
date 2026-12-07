@@ -76,7 +76,7 @@ The federal civil suit
 - July 7, 2026: plaintiffs asked to file an amended complaint adding the WLRN findings: the officers' "documented histories of dangerous driving, pursuit related misconduct, and body worn camera and accountability violations", and the 2021 chase. WLRN names the judge as Aileen Cannon.
 - Aug 14, 2026: officers' motion to dismiss the federal civil rights and conspiracy claims with prejudice. Arguments: no intent to harm; passengers not liable for failing to intervene; no duty to give aid because the women were not in custody; officers of one department cannot conspire with each other; qualified immunity. The motion says the complaint is the families' fourth pleading and the judge gave a final chance to amend.
 - Sept 24, 2026: plaintiffs filed their opposition.
-- Dec 4, 2026 (Friday): hearing in Fort Lauderdale. Date corrected by Frank on 2026-12-07: "The hearing was Friday December 4, correct it". The CBS12 story is logged here under 2026-12-03; that conflict has not been re-checked at CBS12. CBS12 names the judge as Jeffrey Kuntz. He took it under advisement. No ruling yet.
+- Dec 3, 2026 (Thursday): hearing on the officers' motion to dismiss. VERIFIED at CBS12, story published 2026-12-03 12:38: "The officers are also in court today, asking a federal judge to dismiss civil rights and conspiracy claims". "The judge has not ruled on that motion." Frank said Dec 4 and then corrected it on 2026-12-07: "It was the 3rd". The Jan 12 status hearing and Feb 12, 2027 jury trial in that story are Copeland's criminal case, not the civil case.
 - The motion does not ask to dismiss the wrongful death claims against the city.
 - Case number 9:25-cv-81544: EXCERPT only (Justia search summary).
 
@@ -131,7 +131,7 @@ Reasoning (ASSUMPTION, labeled):
 File: problems/evidence/wpb-ghost-chases-proposed-third-amended-complaint-2026-07-07.pdf. Document 67-1, entered on the docket 07/07/2026, 157 pages. Titled "Proposed Third Amended Complaint". Read: pages 1 to 34 in full (facts and pattern allegations), all 44 count headings, Count III in full, Count XI in full. The other counts repeat those for each officer and each estate; not read line by line. Exhibits: none seen after the counts.
 
 VERIFIED from the document:
-- Case number 9:25-cv-81544-AMC. Caption says "JUDGE CANNON". So Cannon had the case on July 7, 2026. CBS12 named Kuntz at the hearing (Dec 4 per Frank). Reassignment date: not checked.
+- Case number 9:25-cv-81544-AMC. Caption says "JUDGE CANNON". So Cannon had the case on July 7, 2026. CBS12 named Kuntz at the Dec 3 hearing. Reassignment date: not checked.
 - First complaint filed 12/10/2025. An amended complaint the same day only added a date.
 - Jurisdiction: 42 U.S.C. 1983 and 1988, 28 U.S.C. 1331 and 1343, with the Florida claims under supplemental jurisdiction, 28 U.S.C. 1367. Notice under 768.28 was sent to the city.
 - Damages sought: over $10,000,000 for each estate and each survivor.

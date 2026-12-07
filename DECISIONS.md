@@ -1,2 +1,2 @@
 
-- 2026-12-07, Frank: "The hearing was Friday December 4, correct it". Corrected in the one-page PDF and the problem file.
+- 2026-12-07, Frank: "It was the 3rd". Hearing date set back to Dec 3, 2026 and confirmed at CBS12.
