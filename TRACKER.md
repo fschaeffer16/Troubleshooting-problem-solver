@@ -14,6 +14,6 @@ Each entry carries: the problem in one line, its file in problems/, status, the 
 ## West Palm Beach "ghost chases" case
 
 - Problem: find everything about the lawsuit and criminal cases from the July 30, 2024 Boynton Beach crash after a West Palm Beach police chase. File: problems/west-palm-beach-ghost-chases.md
-- Status: blocked (opened 2026-12-07).
-- Next step: read the WLRN stories, the federal docket and local coverage at source. Owner: thread, once sites are reachable.
-- Waiting on: Frank to allow www.wlrn.org, dockets.justia.com, www.courtlistener.com, www.wpbf.com, cbs12.com, www.wflx.com, www.wptv.com, www.palmbeachpost.com, or to upload the pages. All facts so far are search summaries only.
+- Status: waiting on Frank (opened 2026-12-07).
+- Next step: read the court records (federal docket, criminal case). Owner: Frank to upload, since the docket sites refuse automated visits. Then the thread settles the judge, case number and trial dates.
+- Waiting on: Frank to say what he wants done with the case. 15 news stories read on 2026-12-07. No court record read.

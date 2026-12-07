@@ -34,3 +34,15 @@ Mistakes: see LEARNINGS.md. Three entries.
 Open questions for Frank: a check-in schedule; who "them" is; what a distraction would be hiding.
 
 Next step: the FAA router finding, Microsoft's own report, and the court software incident.
+
+## 2026-12-07
+
+- Frank asked: "I want you to look up everything you can find about this case for me" (WLRN link, West Palm Beach "ghost chases" suit).
+- Done: problem file opened. Round one: all case sites blocked, nine searches, findings labeled EXCERPT. Frank added eight sites. Round two: 15 news stories downloaded and read in full (WLRN, CBS12, WPBF, WPTV/WFLX). Allowed list re-read and allowed-sites.md updated (169 entries, 164 unique).
+- Not done: no court record read. Justia, CourtListener and the Palm Beach Post refuse automated visits. The officers' criminal trial date, judge and case numbers were not found.
+- Found: crash and chase details from arrest affidavits as reported; charges; firings; Copeland trial set for Feb 12, 2027; federal suit timeline through the Dec 3, 2026 hearing with no ruling; the 2021 four-death chase led by Etienne; the Kia's link to an earlier shooting investigation.
+- Conflicts open: federal judge (Cannon per WLRN in July, Kuntz per CBS12 in December); "indicted" versus charged.
+- Decisions by Frank: none.
+- Mistakes: none logged.
+- Open for Frank: what he wants done with the case; court records; the outages check-in schedule (nothing checked since 2026-11-22).
+- Next step: court records for the West Palm Beach case. Outages problem waits on Frank.

@@ -4,14 +4,13 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 
 - Baseline: a default site. If it comes off for a swap, it goes back on when that research ends.
 - Swap: a site allowed for one problem. It can come off when the list is full.
-- On now: 153 sites (125 baseline, 28 swap). The settings hold 157 entries because www.apple.com, www.pewresearch.org, www.whitehouse.gov and www.php.net are each entered twice.
+- On now: 164 sites (125 baseline, 39 swap). The settings hold 169 entries because go.boarddocs.com, www.apple.com, www.pewresearch.org, www.php.net, www.whitehouse.gov are each entered twice.
 
 ## Status
 
-- Last checked against the environment settings: 2026-11-18.
-- On now: 146 sites (125 baseline, 21 swap). The settings hold 148 entries because www.apple.com and www.pewresearch.org are each entered twice.
+- Last checked against the environment settings: 2026-12-07.
 - Wanted, not on: 0.
-- Cap: not checked. It is at least 157, the number of entries held now. It shows only in the settings screen. 120 was recorded earlier for the EZ Voice environment.
+- Cap: not checked. It is at least 169, the number of entries held now. It shows only in the settings screen. 120 was recorded earlier for the EZ Voice environment.
 - Baseline is every site that was on the list at the first read on 2026-11-17. That grouping is the thread's choice, open to change by Frank.
 
 ## Master list
@@ -48,6 +47,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | blog.youtube | baseline | yes | On the list before 2026-11-17 |
 | business.google.com | baseline | yes | On the list before 2026-11-17 |
 | busplanner.com | baseline | yes | On the list before 2026-11-17 |
+| cbs12.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | cdn.fldoe.org | baseline | yes | On the list before 2026-11-17 |
 | www.cisa.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | www.clinicaltrials.gov | baseline | yes | On the list before 2026-11-17 |
@@ -57,6 +57,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.cnn.com | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | coughdrop.com | baseline | yes | On the list before 2026-11-17 |
 | www.coughdrop.com | baseline | yes | On the list before 2026-11-17 |
+| www.courtlistener.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Refuses automated downloads (403, API 401) |
 | www.cpalms.org | baseline | yes | On the list before 2026-11-17 |
 | cpalmsmediaprod.blob.core.windows.net | baseline | yes | On the list before 2026-11-17 |
 | www.cso.ie | baseline | yes | On the list before 2026-11-17 |
@@ -65,11 +66,13 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | developers.openai.com | baseline | yes | On the list before 2026-11-17 |
 | www.dhs.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | dl.dropboxusercontent.com | baseline | yes | On the list before 2026-11-17 |
+| dockets.justia.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Refuses automated downloads (403) |
 | documentation.prc-saltillo.com | baseline | yes | On the list before 2026-11-17 |
 | doi.org | baseline | yes | On the list before 2026-11-17 |
 | www.dropbox.com | baseline | yes | On the list before 2026-11-17 |
 | www.ebi.ac.uk | baseline | yes | On the list before 2026-11-17 |
 | www.ecfr.gov | baseline | yes | On the list before 2026-11-17 |
+| edudata.fldoe.org | swap | yes | Found on the list 2026-12-07. Not requested by this thread. Purpose not known |
 | elevenlabs.io | baseline | yes | On the list before 2026-11-17 |
 | eric.ed.gov | baseline | yes | On the list before 2026-11-17 |
 | europepmc.org | baseline | yes | On the list before 2026-11-17 |
@@ -81,6 +84,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.fbi.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | www.fda.gov | baseline | yes | On the list before 2026-11-17 |
 | www.federalregister.gov | baseline | yes | On the list before 2026-11-17 |
+| www.flasha.org | swap | yes | Found on the list 2026-12-07. Not requested by this thread. Purpose not known |
 | www.fldoe.org | baseline | yes | On the list before 2026-11-17 |
 | www.forbesaac.com | baseline | yes | On the list before 2026-11-17 |
 | foxnews.com | swap | yes | Added by Frank 2026-11-17 |
@@ -115,11 +119,13 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.myezvoice.com | baseline | yes | On the list before 2026-11-17 |
 | www.nature.com | baseline | yes | On the list before 2026-11-17 |
 | www.ncbi.nlm.nih.gov | baseline | yes | On the list before 2026-11-17 |
+| nces.ed.gov | swap | yes | Found on the list 2026-12-07. Not requested by this thread. Purpose not known |
 | newsroom.tiktok.com | baseline | yes | On the list before 2026-11-17 |
 | www.nsa.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17. Refused shell download (403) |
 | onlinelibrary.wiley.com | baseline | yes | On the list before 2026-11-17 |
 | www.ons.gov.uk | baseline | yes | On the list before 2026-11-17 |
 | openai.com | baseline | yes | On the list before 2026-11-17 |
+| www.palmbeachpost.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Refuses automated downloads (402) |
 | pecs.com | baseline | yes | On the list before 2026-11-17 |
 | www.pewresearch.org | baseline | yes | On the list before 2026-11-17 |
 | www.php.net | swap | yes | Tech outages problem. Added by Frank 2026-11-18 |
@@ -167,8 +173,12 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | us.tobiidynavox.com | baseline | yes | On the list before 2026-11-17 |
 | vercel.com | baseline | yes | On the list before 2026-11-17 |
 | www.weather.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
+| www.wflx.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www.whitehouse.gov | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | www.who.int | baseline | yes | On the list before 2026-11-17 |
+| www.wlrn.org | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
+| www.wpbf.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
+| www.wptv.com | swap | yes | West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www12.statcan.gc.ca | baseline | yes | On the list before 2026-11-17 |
 | www.youtube.com | baseline | yes | On the list before 2026-11-17 |
 
@@ -207,3 +217,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-11-17: Frank approved the clean-up ("Go on the list clean-up"): remove the duplicate entries of www.apple.com and www.pewresearch.org, and remove www.lingraphica.com. The thread's request to remove www.lingraphica.com was rejected by the environments service, no reason given. Nothing changed. This is the second rejection of a change sent by the thread. The clean-up is waiting for Frank to do it in the settings.
 - 2026-11-17: Frank added www.weather.gov, azure.status.microsoft, health.aws.amazon.com, uptimeinstitute.com and www.whitehouse.gov (entered twice). 154 entries, 151 unique. Confirmed by reading the settings. The approved clean-up is not done yet: www.lingraphica.com and the duplicates are still on the list.
 - 2026-11-18: Frank added www.sec.gov and www.php.net (entered twice). 157 entries, 153 unique. Confirmed by reading the settings. The approved clean-up is still not done.
+- 2026-12-07: Frank added www.wlrn.org, dockets.justia.com, www.courtlistener.com, www.wpbf.com, cbs12.com, www.wflx.com, www.wptv.com and www.palmbeachpost.com for the West Palm Beach case. Also found on the list and not requested by this thread: edudata.fldoe.org, nces.ed.gov, www.flasha.org. 169 entries, 164 unique. Confirmed by reading the settings. The approved clean-up is still not done.

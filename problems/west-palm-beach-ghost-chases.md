@@ -1,6 +1,6 @@
 # West Palm Beach "ghost chases" case
 
-Opened 2026-12-07. Status: researching. Blocked on site access.
+Opened 2026-12-07. Status: researching. News coverage read. Court records not read.
 
 ## The problem
 
@@ -9,74 +9,104 @@ Link he sent: https://www.wlrn.org/wlrn-investigations/2026-07-08/lawsuit-west-p
 
 Scope taken from the link: the federal civil suit, the criminal case against the seven officers, the case against the fleeing driver, the GHOST unit history, and the earlier fatal chase.
 
-## What was checked, 2026-12-07 (14:51 to about 15:30 UTC)
+## What was checked
 
-- Plain curl download of the WLRN article: failed, proxy 403. www.wlrn.org is not on the allowed list.
-- Plain curl test of cbs12.com, www.wflx.com, wflanews.iheart.com, www.yahoo.com, www.npr.org, www.courtlistener.com, www.sa15.org, www.wpb.org, www.palmbeachpost.com, www.wptv.com: all failed the same way (no connection through the proxy).
-- www.foxnews.com and www.cnn.com search pages opened. No coverage of this case found in them.
-- Nine web searches. Every fact below is EXCERPT (search summary only). No page on this case has been opened and read. Nothing here is VERIFIED.
+Round one, 2026-12-07 (about 14:51 to 15:30 UTC): every case site was blocked. Nine web searches. All EXCERPT.
 
-## Facts so far (all EXCERPT)
+Round two, 2026-12-07, after Frank added eight sites: 15 news stories downloaded with plain curl and read in full. Facts below are VERIFIED as reported by the named outlet. That means the story was opened and read. It does not mean a court record was read. No court record has been opened.
+
+Stories read (publication date):
+- WLRN 2026-07-08 https://www.wlrn.org/wlrn-investigations/2026-07-08/lawsuit-west-palm-beach-ghost-chases-wlrn-investigation
+- WLRN 2026-01-16 (updated 2026-05-21) https://www.wlrn.org/wlrn-investigations/2026-01-16/revealed-cops-in-south-florida-elite-ghost-unit-left-a-trail-of-red-flags-before-deadly-chase
+- CBS12 2026-12-03 (motion hearing) https://cbs12.com/news/local/seven-west-palm-beach-officers-seek-dismissal-of-federal-claims-in-fatal-chase-lawsuit-marcia-may-pochette-jenice-monique-woods-crash-did-not-render-aid-summon-help-motion-to-dismiss
+- CBS12 2026-12-03 (Copeland) https://cbs12.com/news/local/fleeing-driver-in-fatal-crash-gets-ok-to-move-as-officers-seek-lawsuit-claim-dismissals-west-palm-beach-officers-chase-pursuit-marcia-pochette-jenice-woods
+- CBS12 2025-12-12 (suit filed)
+- WPBF 2026-06-12 (mediation fails) https://www.wpbf.com/article/west-palm-beach-police-chase-lawsuit-mediation-fails-florida/71574740
+- WPBF 2026-06-11 (mediation preview), 2025-12-11 (suit filed), 2025-06-05 (State Attorney statement; "Why did they leave?"), 2024-08-29 (vehicular homicide charges)
+- WPTV/WFLX 2025-12-22 (car seen months earlier) https://www.wflx.com/2025/12/23/west-palm-beach-officers-encountered-car-months-before-deadly-chase-records-show/
+- WPTV 2025-06-05 (arrest affidavit detail), 2025-06-26 (firings), 2024-10-01 (chief fired)
+
+Not opened: dockets.justia.com (site refuses, 403), www.courtlistener.com (403; its data service wants an account, 401), www.palmbeachpost.com (402). So the federal docket is still unread.
+
+## Facts (VERIFIED as reported, outlet named)
 
 The crash
-- July 30, 2024, Meadows Boulevard and North Congress Avenue, Boynton Beach.
-- Killed: Marcia May Pochette, 57, and her daughter Jenice Monique Woods, 27, who was pregnant. They were in a Toyota Corolla. Woods was driving.
-- The fleeing driver: Neoni Copeland, of Boynton Beach, age given as 23 or 24, in a silver Kia Stinger. He reportedly told police he was "actively fleeing from the West Palm Beach Police Department at the time of the crash."
-- The pursuit reportedly reached about 119 to 120 mph on I-95.
-- Officers allegedly left without checking on the people in the Toyota, without calling for help, without telling Boynton Beach Police, and without a report. All seven reportedly wore body cameras. None were on.
+- July 30, 2024. Boynton Beach, North Congress Avenue at Meadows Boulevard. About 8:09 p.m. (WPTV, from arrest documents).
+- Killed: Marcia May Pochette, 57, and her daughter Jenice Monique Woods, 27, newly pregnant. Woods was driving a Toyota Corolla, turning into their neighborhood (WPBF, CBS12). WPBF's Dec 2025 story gives Pochette's age as 54. Every other story says 57.
+- Fleeing driver: Neoni Copeland, 23 at the time, of Boynton Beach, in a gray Kia Stinger. He did not own it. It was a rental from a private owner (WPTV).
+- Boynton Beach police affidavit: Copeland at 108 mph five seconds before the crash, 81 mph at impact. Surveillance video showed Copeland and one pursuing car going the wrong way on Lantana Road (WPBF).
+- Copeland ran, and was caught about 10 minutes later. From his hospital bed: "The police been on me since Palm Beach." (WLRN, WPTV)
 
-The fleeing driver's case
-- Copeland first charged with leaving the scene of a fatal crash and resisting arrest. Vehicular homicide (two counts) added later. A March 2025 bond hearing also listed driving without a valid license.
-- A recent CBS12 headline says he "gets OK to move". Details not read. Current status of his case: not checked at source.
+The chase, from the arrest affidavits as reported by WPTV and WLRN
+- Six officers were making an armed robbery arrest and were also watching for the Kia. They wanted to interview its driver about a separate incident. WLRN: GHOST wanted to interview the driver about a shooting from the spring.
+- A patrol officer, Christian Maroto, tried to stop the Kia for tinted windows at 45th Street and Australian Avenue. It fled. Maroto did not chase because he had "no reason to."
+- Rekdahl, in an unmarked pickup with Borgen and Thomas, kept following. Danielovich and Stedfelt (Bike Unit, marked SUV) joined. Etienne drove the third car with Loayza.
+- Chase began 7:59 p.m. at 25th Street and Australian Avenue. South to Okeechobee Boulevard, I-95 south, Lantana Road exit. About 13 miles.
+- Vehicle location data: 119 mph on I-95 south, 98 mph on Lantana Road, 103 mph on I-95 north after the crash.
+- After the crash Rekdahl swerved around the wreckage and drove on. Danielovich and Etienne turned around. No one got out, called for help, or told a supervisor. All seven wore body cameras. None were on.
+- The GHOST radio channel was unmonitored and not recorded (WLRN, from the internal affairs report).
+- The lieutenant on duty learned of it almost three hours later, through a call that started with a Boynton Beach police captain. Lt. Richard Dunleavy to internal affairs: "They went out of their way not to tell me anything."
+- Boynton Beach police identified the West Palm officers from surveillance video. GPS and phone records confirmed it (WPBF).
+- The city told WPTV that body camera footage, dash camera footage and pursuit reports "do not exist."
+
+Why that car (WPTV, 2025-12-22)
+- April 9, 2024: West Palm officers helping Palm Springs police with a shooting investigation found the same Kia and arrested its driver, David Varela, on drug charges. One of the officers there was later one of the three chase drivers.
+- Varela had five warrants out at the time of the chase. He was arrested three weeks after the crash and later pleaded guilty to firearm and drug charges.
+- Copeland has no criminal convictions, per court records cited by WPTV.
+- Not proven: that the officers thought Varela was driving. No source says so. ASSUMPTION if stated.
+
+Copeland's case
+- Charged with leaving the scene of a fatal crash and resisting arrest, then two counts of vehicular homicide (Aug 2024). Pleaded not guilty.
+- On in-house arrest since March 2025. Judge on 2026-12-03 allowed him to move to Plantation.
+- Status hearing Jan 12, 2027. Jury trial set for Feb 12, 2027 (CBS12).
 
 The officers' criminal case
-- Arrested June 2025 after an investigation by the State Attorney's Office Public Corruption Unit.
-- Drivers: Danielovich, Etienne, Rekdahl. Each: two counts of leaving the scene of a crash involving death (first-degree felony) plus one count of official misconduct (third-degree felony). Up to 65 years if convicted.
-- Passengers: Loayza, Borgen, Stedfelt, Thomas. Each: one count of official misconduct. Up to five years.
-- Danielovich and Stedfelt were bicycle officers. Borgen, Etienne, Loayza, Rekdahl and Thomas were in GHOST (Gang and Habitual Offender Suppression Team).
-- All pleaded not guilty. A judge denied one officer's motion to dismiss (officer and date not in the summary).
-- City fired all seven. The police union announced it on June 26, 2025.
-- No trial date, plea deal, conviction or sentence found.
-- WLRN uses "indicted". Other outlets say "arrested and charged". Charging document not seen.
+- State Attorney's criminal investigation began Aug 6, 2024. Officers turned themselves in June 4, 2025. Charges announced June 5, 2025 by State Attorney Alexcia Cox: "a disturbing betrayal of the public trust."
+- Drivers Austin B. Danielovich, Pierre F. Etienne, Christopher C. Rekdahl: two counts of leaving the scene of a crash involving death (first-degree felony) and one count of official misconduct (third-degree felony). Bond $125,000 each.
+- Passengers Michael E. Borgen, William L. Loayza, Brandan C. Stedfelt, Darien J. Thomas: one count of official misconduct each.
+- All pleaded not guilty. FOP Lodge 2 supports them.
+- Fired June 25 to 26, 2025. Paid out about $150,000 in total for unused leave (WLRN).
+- Trial date, judge, case numbers: NOT FOUND in the stories read. The "judge rejects bid to dismiss" Palm Beach Post story could not be opened.
 
 The federal civil suit
-- Pochette et al v. City of West Palm Beach et al, case 9:25-cv-81544, U.S. District Court, Southern District of Florida. Plaintiffs listed: Junel Pochette and Devin Woods.
-- Complaint filed December 10, 2025. Amended complaint December 29, 2025. Seeks more than $10 million.
-- Claims: wrongful death, federal civil rights and conspiracy claims, failure to render aid, negligent training, failure to enforce the city's pursuit policy. Says the practice was "colloquially known within the department as a ghost chase."
-- Mediation ended with no settlement (WPBF). Date not confirmed. Discovery and depositions to follow.
-- The seven officers moved to dismiss the federal civil rights and conspiracy claims with prejudice. They argue passengers cannot be liable for failing to intervene, the Constitution did not require aid because the women were not in custody, and qualified immunity in the alternative. The motion does not target the wrongful death claims against the city.
-- Hearing in Fort Lauderdale reported around December 3, 2026. Judge said he will rule later. Judge's name not found.
-- City's lawyers say there is not enough evidence of a pattern of GHOST chases.
+- Filed Dec 10, 2025, Southern District of Florida. 22 pages. More than $10 million. Plaintiffs: Junel Pochette (husband and father) and Devin Woods (husband). Lawyers: Scott Smith, Linda Capobianco, Kevin Anderson, Jerome Stone.
+- Counts: wrongful death, failure to render aid, civil rights violations, negligent infliction of emotional distress. Alleges a "widespread custom" of unauthorized pursuits and cites six other incidents since 2002.
+- "Ghost chase": pursuits run covertly "in an intentional effort to evade departmental scrutiny."
+- Mediation Friday June 12, 2026: no agreement. Smith said it is unclear whether the city has enough insurance.
+- July 7, 2026: plaintiffs asked to file an amended complaint adding the WLRN findings: the officers' "documented histories of dangerous driving, pursuit related misconduct, and body worn camera and accountability violations", and the 2021 chase. WLRN names the judge as Aileen Cannon.
+- Aug 14, 2026: officers' motion to dismiss the federal civil rights and conspiracy claims with prejudice. Arguments: no intent to harm; passengers not liable for failing to intervene; no duty to give aid because the women were not in custody; officers of one department cannot conspire with each other; qualified immunity. The motion says the complaint is the families' fourth pleading and the judge gave a final chance to amend.
+- Sept 24, 2026: plaintiffs filed their opposition.
+- Dec 3, 2026: hearing in Fort Lauderdale. CBS12 names the judge as Jeffrey Kuntz. He took it under advisement. No ruling yet.
+- The motion does not ask to dismiss the wrongful death claims against the city.
+- Case number 9:25-cv-81544: EXCERPT only (Justia search summary).
 
-GHOST unit history (WLRN)
-- January 16, 2026 WLRN investigation: discipline problems among the three drivers before the crash, including a criminal investigation and accusations of violence. The department said it had no written objectives, training manuals or specific policies for GHOST.
-- July 8, 2026 WLRN follow-up: the suit now cites WLRN's findings and alleges a history of reckless chases. One GHOST officer led a chase on July 30, 2021 that ended in a crash that killed four people. Which officer: not in the summary.
-- WFLX, December 23, 2025: records show West Palm Beach officers encountered the car months before the deadly chase.
-- GHOST was disbanded under former chief Frank Adderley. Current chief Tony Araujo is reported to be working on a new street crimes unit.
-- Separate matter, not this case: July 31, 2026 firing of five command officers over overtime "double-dipping".
+GHOST and the department (WLRN)
+- Started late 2019 by Chief Frank Adderley under Mayor Keith James. Ten officers, two sergeants, a lieutenant and a captain (Dennis Wrobbel). No written objectives, training manuals or specific policies.
+- July 30, 2021: Etienne and GHOST officers Neil Sterk and Casey Stripling chased a 17-year-old in a stolen Nissan Rogue on Beeline Highway. He crashed at PGA Boulevard at about 98 mph. Four died: Jay'Oni Leonard, 14, Alexia Simpson, 17, Elizabeth Anderson, 62, George Nienhouse, 65. Officers said they stopped 3.5 miles short. Stripling on body camera: "We followed it down just to make sure it was out of the area, and we walked right into this." Etienne's camera was off until after the crash. PBSO found the pursuit ended where the officers said. The driver, Christopher Garrett Jr., is serving 15 years. The city settled two wrongful death suits for $300,000.
+- Rekdahl: 2022 detention complaint cleared in four days; promoted to GHOST three months later; five citizen complaints, force used 33 times; eight-hour suspension in 2023 for damaging his cruiser three times.
+- Danielovich: suspect in a December 2022 off-duty hit and run in Martin County; no charges; no internal inquiry found; civil case settled Aug 2024. Force used 18 times in three years; written reprimand in 2023.
+- Insurance payouts for crashes and misconduct: under $900,000 in the two years before GHOST, about $4.2 million in the three years after.
+- Adderley dissolved GHOST after the 2024 crash. He was fired in October 2024. The mayor referred to the crash investigation when he spoke about the firing (WPTV).
+- Chief Tony Araujo plans a new street crimes unit.
 
 ## Conflicts and gaps to settle at source
 
-- Motion to dismiss date: one summary says August 14, others point to early December 2026. Needs the docket.
-- Year of the motion: some summaries read as 2025. The suit was not filed until December 2025, so 2025 cannot be right. Needs the docket.
-- Copeland's age: 23 or 24.
-- "Indicted" versus "charged by information".
-- Judge in the federal case, judge in the criminal case, criminal case numbers, trial dates.
-- Which officer led the 2021 chase, and what happened in that case.
-- Whether Copeland's car was stolen: not found.
-- What the city and the police department have said in their own words.
+- The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
+- Case number is from a search summary only.
+- The officers' criminal trial date, judge and case numbers.
+- "Indicted" (WLRN) versus arrested on affidavits and charged by the State Attorney (WPTV, WPBF). The stories describe arrest affidavits, not a grand jury.
+- WPBF once called the passengers' charge a misdemeanor. The State Attorney's statement says third-degree felony.
+- Whether the amended complaint with the WLRN findings was allowed in.
+- The six other incidents since 2002 named in the complaint.
 
-## Blocked sites
+## Blocked sources
 
-All blocked by the environment's network settings (not on the allowed list).
+1. https://dockets.justia.com/docket/florida/flsdce/9:2025cv81544/702922. On the allowed list. The site refuses automated visits (403). Needed: judge, filing dates, the list of filings.
+2. www.courtlistener.com. On the allowed list. Refuses automated visits. Needed: the complaint, the motion to dismiss, the opposition.
+3. www.palmbeachpost.com. On the allowed list. Refuses (402). Needed: the ruling on one officer's motion to dismiss his criminal case; discipline histories.
+4. Palm Beach County Clerk criminal records. Host not confirmed. Needed: the officers' case numbers and trial dates.
 
-1. https://www.wlrn.org/wlrn-investigations/2026-07-08/lawsuit-west-palm-beach-ghost-chases-wlrn-investigation and https://www.wlrn.org/wlrn-investigations/2026-01-16/revealed-cops-in-south-florida-elite-ghost-unit-left-a-trail-of-red-flags-before-deadly-chase. Needed: the full findings, the 2021 chase, the new court filings.
-2. https://dockets.justia.com/docket/florida/flsdce/9:2025cv81544/702922 and www.courtlistener.com. Needed: the docket, judge, filing dates, the complaint and motion.
-3. https://www.wpbf.com/article/west-palm-beach-police-chase-lawsuit-mediation-fails-florida/71574740 and other WPBF stories. Needed: mediation date, criminal case status.
-4. cbs12.com stories on the suit, the motion to dismiss and the fleeing driver. Needed: motion details, Copeland's status.
-5. https://www.wflx.com/2025/12/23/west-palm-beach-officers-encountered-car-months-before-deadly-chase-records-show/. Needed: the earlier encounter with the car.
-6. www.wptv.com stories on the arrest, the 119 mph claim and the firings.
-7. www.palmbeachpost.com. Needed: the judge's ruling on the officer's motion to dismiss, discipline histories.
+Frank can open any of these and upload a PDF or screenshot.
 
 ## Causes considered
 
@@ -84,4 +114,4 @@ None yet. Frank asked for the facts of the case. No question about cause has bee
 
 ## Options and Frank's choice
 
-Waiting on Frank: add the sites, or upload the pages.
+Waiting on Frank: what he wants done with the case, and court records if he wants the dates settled.

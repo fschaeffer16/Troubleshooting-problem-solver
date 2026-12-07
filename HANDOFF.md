@@ -35,3 +35,4 @@ See DECISIONS.md.
 
 - New problem: West Palm Beach "ghost chases" case. File: problems/west-palm-beach-ghost-chases.md. Nine searches run. Every fact is EXCERPT. No source page opened: all the sites that carry the case are off the allowed list. Site requests given to Frank in code format. Federal case number from search: 9:25-cv-81544, Southern District of Florida.
 - Tech outages problem: nothing checked since 2026-11-22 20:04 UTC. Still no check-in schedule from Frank.
+- Later on 2026-12-07: Frank added the eight sites. www.wlrn.org, www.wpbf.com, cbs12.com, www.wflx.com and www.wptv.com open with plain curl. dockets.justia.com, www.courtlistener.com and www.palmbeachpost.com refuse automated visits. 15 stories read and recorded in the problem file. Court records still unread. allowed-sites.md updated: 169 entries, 164 unique.
