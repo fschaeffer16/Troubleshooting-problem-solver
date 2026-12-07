@@ -682,6 +682,14 @@ Frank, 2026-12-07: "they were never shut out from suing the city right? That is 
   - "authorized" and "may": the city is allowed to pay, not required.
 - Perez v. City of Sweetwater (11th Cir. 2019), quoting Connick and Monell (VERIFIED): a city is liable under section 1983 only for its own acts, not for employing the officer. Firing does not change that either way.
 
+### S.D. Fla. Local Rules 7.1(c) and 7.8, read from Frank's upload (2026-12-07)
+
+Saved as problems/evidence/sd-fla-local-rules-revised-2021-12-01.pdf (125 pages, "Revised December 1, 2021"). VERIFIED:
+
+- Rule 7.8: a notice may be filed when authorities "come to a party's attention after the party's motion or memorandum of law has been filed or after oral argument but before a decision has been rendered". "Such authority may pre-date the motion, memorandum, or oral argument." The notice "shall contain citations ... and shall state the reasons for the filing ..., referring either to the page of the motion or memorandum of law or to a point argued orally." The other side may respond within seven days. "The bodies of the notice and the response shall not exceed 200 words each. No replies are permitted." The party "may promptly file".
+- Rule 7.1(c)(1): "No further or additional memoranda of law shall be filed and served without prior leave of Court."
+- Limit: this is the 2021 edition. Whether a later edition changed either rule: not checked. D.E. 104 was filed under Rule 7.8 on Dec. 2, 2026, so the rule is still in use.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
