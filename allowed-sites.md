@@ -239,3 +239,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-12-07: the thread asked Frank to add cdn.ca9.uscourts.gov and www.supremecourt.gov (Soakai v. Abdelaziz and petition 25-427; West Palm Beach case). Both returned CONNECT 403.
 - 2026-12-07: Frank added cdn.ca9.uscourts.gov and www.supremecourt.gov. Both open. Rows not yet placed in the table.
 - 2026-12-07: Frank added oaklandside.org and www.ktvu.com (Soakai settlement). Both open. Rows not yet placed in the table.
+- 2026-12-07: requested `leginfo.legislature.ca.gov` (California code text, for the Soakai state-law comparison). Blocked, CONNECT tunnel 403. Waiting on Frank.

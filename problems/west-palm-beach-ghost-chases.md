@@ -603,6 +603,21 @@ Upload saved as problems/evidence/oaklandside-soakai-17m-settlement-2026-08-13.p
 
 Frank's point, 2026-12-07: "the settlement would never have been 17M if the case was not allowed to proceed in federal court". The order supports it: dismissal fight lost by the city (May 2025), review denied (Mar. 2, 2026), settlement reported Aug. 13, 2026. ASSUMPTION: that the ruling caused the size of the settlement. No source states the city's reason. Not checked: whether California law would have capped a state-court award.
 
+### California state-court limits, checked for the Soakai comparison (2026-12-07)
+
+Frank, 2026-12-07: "Check to see if California has caps on state court awards".
+
+- leginfo.legislature.ca.gov: blocked by the network settings (CONNECT tunnel 403). courts.ca.gov, law.justia.com, codes.findlaw.com: blocked. So no California statute was read at source.
+- Ramirez v. City of Gardena, 14 Cal. App. 5th 811, 221 Cal. Rptr. 3d 897 (Cal. Ct. App. 2017), read at static.case.law. VERIFIED from the opinion (the court quoting the statutes):
+  - In California "sovereign immunity is the rule" and "governmental liability is limited to exceptions specifically set forth by statute."
+  - Vehicle Code 17001: a public entity "is liable for death or injury ... proximately caused by a negligent or wrongful act or omission in the operation of any motor vehicle by an employee".
+  - Vehicle Code 17004.7(b)(1): an agency "that adopts and promulgates a written policy on, and provides regular and periodic training on an annual basis for, vehicular pursuits ... is immune from liability for civil damages for personal injury to or death of any person".
+  - Vehicle Code 17004 "provides broad immunity to public employees who cause the injury or death of another while pursuing a suspect in an emergency vehicle in the line of duty."
+  - Result: a passenger died in a police pursuit; the city won on 17004.7 immunity.
+- EXCERPT (search only): the California Supreme Court affirmed Ramirez in 2018. Government Code 818 bars punitive damages against a public entity.
+- NOT FOUND: any general dollar cap on what a California city pays, like Florida's 768.28(5). Looked in: two web searches. Statute not read, so this is not settled.
+- Not checked: whether the Soakai family pleaded state claims, whether Oakland met 17004.7, the current wording of 17004.7.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
