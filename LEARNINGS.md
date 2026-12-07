@@ -1,2 +1,2 @@
 
-- 2026-12-07: The first one-page PDF put Copeland's criminal dates (Jan 12 status hearing, Feb 12, 2027 trial) on the civil case timeline. Lesson: check which case a date belongs to before placing it. Also: when Frank gives a date that conflicts with a source, reopen the source before changing the document.
+- 2026-12-07: Told Frank that Soakai was not in the plaintiffs' filings, and built a PDF page on that. It was wrong. The city's reply at D.E. 64 shows the plaintiffs cited Soakai and Sauers in June 2026. D.E. 64 was in hand and was not searched; the search covered five filings only. Lesson: before saying something is absent from the filings, search every filing on hand, and name the ones not seen. "Not found in five" is not "not filed".

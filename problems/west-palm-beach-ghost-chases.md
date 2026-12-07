@@ -705,6 +705,20 @@ Frank's screenshot of the WLRN payouts chart (2026-12-07), read: "from less than
 
 Frank, 2026-12-07: "the city already offered 3M settlement and the family rejected it" and "you do not need a source. that is information I have". Recorded as Frank's information. No published report found (one web search, no result). Not placed in the PDF. ASSUMPTION on meaning: an offer ten times the $300,000 state cap suggests the city sees exposure beyond the state claims.
 
+### Correction: Soakai was already cited by the plaintiffs (2026-12-07)
+
+Frank, 2026-12-07: "The lawyer told me that Soakai was in the brief they argued last week. Are you sure it is not part of the brief filed?"
+
+Re-check run across every filing on hand, not only the five searched before. Result:
+
+- D.E. 64, the city's reply on its earlier motion to dismiss the Second Amended Complaint, entered June 25, 2026, page 5. VERIFIED: "Plaintiffs' reliance on non-Eleventh Circuit authority is misplaced. Estate of Soakai v. Abdelaziz involved denial of qualified immunity where officers allegedly acted with an intent to harm a fleeing suspect unrelated to any legitimate law enforcement purpose, which is consistent with County of Sacramento v. Lewis. 137 F.4th 969, 976 (9th Cir. 2025) ... Sauers v. Borough of Nesquehoning likewise ... Neither case helps Plaintiffs because they never pled a Fourteenth Amendment violation nor invoked the applicable legal standard."
+- So the plaintiffs cited Soakai and Sauers in their response at ECF No. 63, before June 25, 2026. The earlier statements here that Soakai and Sauers were "absent" from the filings were wrong. They were true only for the complaint, D.E. 78, 79, 93 and 104. D.E. 64 was in hand and was not searched.
+- Whether Soakai is also in D.E. 86: not seen. The lawyer says it was in the brief argued Dec 3.
+- Reporter citation for Soakai, from the city's brief: 137 F.4th 969. Not confirmed at the reporter.
+- Still zero hits in every filing on hand: Owen, Myers, the Perez appeal number 18-10498, "terroriz", Maroto, Varela, "insurance", Hope v. Pelzer, Taylor v. Riojas, 111.071, "bolted". D.E. 86 and the response to the city are still unseen, so these are not confirmed absent.
+- New point found: the city itself wrote that Soakai's rule "is consistent with County of Sacramento v. Lewis". Its only objection in June was that the Second Amended Complaint "never pled a Fourteenth Amendment violation". The Third Amended Complaint (D.E. 70) now pleads "a purpose to cause harm unrelated to the legitimate object of arrest".
+- Effect: page one of documents/soakai-and-the-rule-7-8-window.pdf is wrong where it treats Soakai as not in the filings and recommends a notice to introduce it. Not to be sent as is.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
