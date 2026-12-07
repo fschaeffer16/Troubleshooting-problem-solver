@@ -416,6 +416,8 @@ Frank's words: "The city says pursuit records 'do not exist'. Does this not show
 
 - 2026-12-07, after Frank added the sites: appsgp.mypalmbeachclerk.com opens (200). The case search (eCaseView) sits behind a guest login protected by Google reCAPTCHA and multi-factor authentication. The thread does not get past a CAPTCHA, so the search was not run. www.mypalmbeachclerk.com refuses automated visits (403 from the site). www.sa15.org redirects to sa15.org, which is not on the allowed list (proxy 403). Arrest affidavits still not in hand.
 
+- 2026-12-07, Frank's words: "the city's lack of oversight created an environment in which these officers believed they could act with impunity. Also, did the plantiff attempt to speak with man who they were chasing?" Checked in the complaint: the words "impunity", "embolden" and "culture" appear 0 times; "condoning", "tolerating" and "acquiescing" are pleaded against the city. Copeland is not a defendant. The complaint uses only his recorded statement to Boynton Beach police (paragraph 24 and the affidavit). Whether the plaintiffs' lawyers tried to speak with him: NOT FOUND in the complaint or any story read. His criminal case is pending.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
