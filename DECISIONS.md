@@ -26,3 +26,4 @@ Every ruling Frank makes, dated, in his words.
 - On the West Palm Beach document: "Build the PDF now with all of this. Make sure it is visual, cited and accurate"
 - On which arguments go in it: "Also, make sure these are not weak arguments that the plantiff attorneys likely saw and dismissed and not helping their case. I want to make sure you really dug into the federal case law that supports keeping the case in federal court"
 - On more research after the PDF: "Read the seven cases you did not check. And Dig for a clear cut reason to keep this in federal court. The officer's immunity does not trump the victims civil rights. You also need to dig more into the rights of the victims in this case"
+- On the standard for this work: "You are here to prove you can find things a paralegal cannot"
