@@ -40,3 +40,4 @@ See DECISIONS.md.
 - 2026-12-07 round nine (West Palm Beach): the counts against Etienne incorporate only complaint paragraphs 1 to 63, so his history in paragraph 91 is outside them, and his own knowledge from the 2021 chase is not pleaded. Frank asked to see every gap before any PDF is made. Opposition brief still not in hand.
 - 2026-12-07 round ten: www.wpb.org opens. City IA audit AUD20-05 read and saved in problems/evidence/. The 2021 Special Investigations Audit is not on the city auditor pages.
 - 2026-12-07 round eleven: no GHOST productivity figures exist in any source opened; no GHOST dismissals before June 2025. Etienne gave aid at the 2021 crash and left the 2024 one. FBI/FDLE homicide counts not checked.
+- 2026-12-07 round twelve: homicide counts unverified; need www.fdle.state.fl.us, cde.ucr.cjis.gov or ucr.fbi.gov. Corrupt-motive theory recorded as untested, not discounted.

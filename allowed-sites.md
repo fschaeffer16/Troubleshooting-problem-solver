@@ -226,3 +226,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-12-07: Frank added www.leg.state.fl.us, www.flsenate.gov and media.ca11.uscourts.gov. Confirmed by download test (all three answered 200). Settings not re-read, so the counts in the header are from the earlier read plus three: 172 entries, 167 unique.
 - 2026-12-07: Frank added library.law.fsu.edu (Florida Supreme Court records, West Palm Beach case). Confirmed by download test. Not yet placed in the sorted table; settings not re-read.
 - 2026-12-07: Frank added www.wpb.org (city audit reports, West Palm Beach case). Confirmed by download test. Settings not re-read; header counts stale.
+- 2026-12-07: the thread asked Frank to add www.fdle.state.fl.us, ucr.fbi.gov and cde.ucr.cjis.gov (homicide counts, West Palm Beach case). Not yet added.

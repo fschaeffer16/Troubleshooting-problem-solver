@@ -360,6 +360,24 @@ Dismissals:
 
 New fact for the Etienne argument (VERIFIED, WLRN, from the sheriff's report and body camera footage): after the 2021 crash Etienne "bolted out of his police cruiser towards the fiery wreck" and "tried to help the driver who was still alive". In 2024 he drove away. Not in the complaint (paragraphs 61 and 62 checked).
 
+## Homicide counts and the corrupt-motive theory (round twelve, 2026-12-07)
+
+Frank's words: "Yes, pull the FBI and state homicide counts. I am curious why we are not raising the possibility that they were chasing the guy because the guy had something on them. This wasn't tinted windows, they knew who they were chasing ... if you can chase with no cameras, radios, lights or anything, then we can argue the chase was for corrupt reasons by the officers - especially Ettine".
+
+Homicide counts:
+- BLOCKED by the environment (proxy 403): www.fdle.state.fl.us, cde.ucr.cjis.gov, ucr.fbi.gov, api.usa.gov. www.fbi.gov is allowed but refuses automated visits (403).
+- EXCERPT only (search summary, not opened): FBI 2019 table lists 17 murders for West Palm Beach; a secondary site (city-data.com, not a legitimate source under the rules) lists 17 (2019), 18 (2020), 19 (2021), 25 (2022), 14 (2023), 10 (2024). Unverified. Not to be used until read at the FBI or FDLE.
+- VERIFIED (WPTV, Jan. 24, 2020): the department's own count was 27 in 2018 and 19 in 2019.
+
+Corrupt-motive theory, tested against what is in hand:
+- For: no cameras, no radio, unrecorded channel, unregistered tags on both unmarked cars, a tag changed after the crash, no attempt to catch Copeland, Copeland's statement that the pickup "was trying to hit him", the city's answer that records "do not exist", and officers wanting to "interview" the driver rather than arrest him.
+- Against, or pointing elsewhere: WPTV: Copeland "has no criminal convictions". He told Boynton police "I don't know ... what's going on" and "I didn't do" anything. He did not own the car. No source reports any earlier contact between Copeland and any of the seven officers. NOT FOUND: anything he "had on them".
+- The officers knew the car, not the driver. On April 9, 2024 the same Kia was driven by David Varela, arrested by West Palm officers helping on a Palm Springs shooting; one of the three later chase drivers interviewed a witness that night (WPTV does not name which). Varela had five warrants on July 30, 2024, one tied to that shooting. WLRN: GHOST wanted to interview the driver "about a shooting from the spring".
+- Best-supported reading (ASSUMPTION, no source states it): they chased the car expecting Varela. That explains not pursuing Copeland on foot once the driver was seen to be someone else, as well as a corrupt motive does. It is not proven either.
+- Which Etienne role in April 9: not checked. WPTV does not name the officer.
+- What would test it: the Internal Affairs file IA 24-005; the officers' statements; phone and GPS records; the April 9 body camera footage and reports; Copeland's full statement; any tie between the officers and Varela. None in hand.
+- Pleading rule not yet read at source: Federal Rule of Civil Procedure 11(b)(3) (factual claims need evidentiary support or a likely prospect of it after discovery).
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
