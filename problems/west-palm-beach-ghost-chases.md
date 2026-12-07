@@ -126,10 +126,37 @@ Reasoning (ASSUMPTION, labeled):
 - That is why the motion to dismiss matters: if the federal claims fall, what remains is the capped wrongful death claim against the city.
 - The plaintiffs' likely path around Lewis: this was not an "instant judgment" arrest chase but a covert pursuit over a traffic stop, and leaving the scene shows more than negligence. Not confirmed against the opposition brief.
 
+## The complaint itself (uploaded by Frank 2026-12-07)
+
+File: problems/evidence/wpb-ghost-chases-proposed-third-amended-complaint-2026-07-07.pdf. Document 67-1, entered on the docket 07/07/2026, 157 pages. Titled "Proposed Third Amended Complaint". Read: pages 1 to 34 in full (facts and pattern allegations), all 44 count headings, Count III in full, Count XI in full. The other counts repeat those for each officer and each estate; not read line by line. Exhibits: none seen after the counts.
+
+VERIFIED from the document:
+- Case number 9:25-cv-81544-AMC. Caption says "JUDGE CANNON". So Cannon had the case on July 7, 2026. CBS12 named Kuntz at the Dec 3 hearing. Reassignment date: not checked.
+- First complaint filed 12/10/2025. An amended complaint the same day only added a date.
+- Jurisdiction: 42 U.S.C. 1983 and 1988, 28 U.S.C. 1331 and 1343, with the Florida claims under supplemental jurisdiction, 28 U.S.C. 1367. Notice under 768.28 was sent to the city.
+- Damages sought: over $10,000,000 for each estate and each survivor.
+- 44 counts, 22 per estate: wrongful death against the city (state); failure to render aid against the city (state); Fourteenth Amendment substantive due process against each of the seven officers (1983); a 1983 claim against the city; conspiracy against each officer (1983); failure to train and failure to supervise against the city (1983); negligent retention, training and supervision against the city (state).
+- Officers are sued individually on the federal counts only. No state-law count names an officer.
+- How it meets Lewis (Count III, paragraphs 135 to 138): pleads "a purpose to cause harm unrelated to the legitimate object of arrest". Says the conduct "was not an instinctive or instantaneous reaction to a sudden emergency" and "actual deliberation was practical throughout". Evidence offered for purpose: after ten minutes and 12 to 13 miles, the officers "made no effort whatsoever to apprehend" Copeland. "A pursuit genuinely undertaken to apprehend a fleeing suspect does not end with the pursuing officers abandoning both the suspect and the dying victims." In the alternative: deliberate indifference shocks the conscience because there was time to deliberate.
+- Facts not in the news stories read: Copeland told Boynton police the pursuing cars "repeatedly attempted to cut him off" and the pickup "was trying to hit him" on I-95. Both unmarked cars carried unregistered tags that were not theirs; the tag on the Dodge Ram was changed between the crash and 12:56 a.m. and later found inside the truck by a State Attorney investigator. Eleven minutes after the crash Danielovich and Stedfelt made a traffic stop with cameras on and radio in use. Internal affairs case IA 24-005 closed June 23, 2025 with sustained findings against all seven.
+- Timeline from the State Attorney's affidavit as quoted: Etienne southbound past the scene 8:11:24, northbound after a U-turn 8:11:46. Danielovich southbound 8:11:30, northbound 8:11:53. Rekdahl drove past.
+- Pattern pleaded against the city: seven earlier pursuits (2002, 2012, May 2019, July 2019, 2020, 2021, 2023); a 2021 Special Investigations Audit that warned officers could switch off cameras to hide misconduct and recommended random supervisor review, which the city declined; a March 29, 2022 Internal Affairs Audit (57 percent of complaints late; 348 use-of-force incidents in the database, 14 identified by Internal Affairs); an April 2025 outside assessment finding no supervisor training.
+- Officer histories pleaded: Etienne, sustained unauthorized pursuit in 2018 (wrong way on I-95), body camera violation 2020, five pursuits and five accidents 2017 to 2023, resigned from Palm Beach Gardens police in 2015 to avoid termination. Rekdahl, sustained pursuit policy violation on June 9, 2024, seven weeks before the crash. Loayza, a pursuit on June 11, 2024. Danielovich, body camera reprimand 2023; favorable performance review three weeks after the crash while on leave.
+- GHOST detectives were told in writing they "are afforded the opportunity to work with limited supervision."
+
+Differences from news coverage:
+- The complaint says the pursuit was "based solely on a non-criminal vehicular traffic infraction". WPTV and WLRN report the officers also wanted to interview the driver about another incident.
+- The complaint's timeline table says five police vehicles. The affidavit it quotes says three.
+- Thomas's first name is spelled Darian here, Darien in the State Attorney's statement.
+
+ASSUMPTION: this proposed third amended complaint was allowed in. Reason: the Aug 14 motion calls the complaint the families' fourth pleading, and this would be the fourth. Not confirmed on the docket.
+
+Still not in hand: the plaintiffs' opposition brief of Sept 24, 2026; the motion to dismiss itself; any order.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
-- Case number is from a search summary only.
+- Case number: settled. 9:25-cv-81544-AMC, from the complaint.
 - The officers' criminal trial date, judge and case numbers.
 - "Indicted" (WLRN) versus arrested on affidavits and charged by the State Attorney (WPTV, WPBF). The stories describe arrest affidavits, not a grand jury.
 - WPBF once called the passengers' charge a misdemeanor. The State Attorney's statement says third-degree felony.
