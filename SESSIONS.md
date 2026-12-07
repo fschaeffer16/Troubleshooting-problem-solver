@@ -53,3 +53,4 @@ Next step: the FAA router finding, Microsoft's own report, and the court softwar
 - Round twelve, 2026-12-07: homicide counts blocked at FBI and FDLE (sites not allowed; www.fbi.gov refuses). Corrupt-motive theory tested: no evidence Copeland had anything on the officers; evidence points to the car and Varela. Sites requested from Frank.
 - Round thirteen, 2026-12-07: FBI homicide counts 2015 to 2025 pulled from the Crime Data Explorer and cross-checked with FBI Table 8 for 2018 and 2019. FDLE refuses automated visits.
 - Round fourteen, 2026-12-07: Frank asked about the missing records, the tag swap and the clerk site. Corrected: the city denied camera footage and reports, not tracking data (AVL data is quoted in the affidavit). Clerk and State Attorney sites blocked; requested.
+- Later, 2026-12-07: clerk case search opens but is behind reCAPTCHA; not passed. sa15.org (no www) needed. Frank given steps to pull the affidavits himself.

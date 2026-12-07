@@ -414,6 +414,8 @@ Frank's words: "The city says pursuit records 'do not exist'. Does this not show
 - Clerk's site: BLOCKED by the environment (proxy 403): www.mypalmbeachclerk.com, appsgp.mypalmbeachclerk.com, applications.mypalmbeachclerk.com, www.sa15.org, www.bbfl.us. Host names for the clerk's case search are from memory, not confirmed.
 - Law not read: Eleventh Circuit access-to-courts claims; spoliation.
 
+- 2026-12-07, after Frank added the sites: appsgp.mypalmbeachclerk.com opens (200). The case search (eCaseView) sits behind a guest login protected by Google reCAPTCHA and multi-factor authentication. The thread does not get past a CAPTCHA, so the search was not run. www.mypalmbeachclerk.com refuses automated visits (403 from the site). www.sa15.org redirects to sa15.org, which is not on the allowed list (proxy 403). Arrest affidavits still not in hand.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
