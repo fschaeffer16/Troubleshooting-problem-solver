@@ -112,6 +112,15 @@ Not read at source:
 - Eleventh Circuit cases on chases and bystanders. Its site is not on the allowed list. This is the law that binds the judge here.
 - The complaint, the motion and the opposition.
 
+Round four, 2026-12-07, after Frank added www.leg.state.fl.us, www.flsenate.gov and media.ca11.uscourts.gov (all three open with plain curl):
+
+- Florida Statutes 768.28(5)(a), 2026 edition, read at www.flsenate.gov. VERIFIED: the city is not liable to pay "a claim or a judgment by any one person which exceeds the sum of $200,000" or more than "$300,000" for one incident. A larger judgment can be entered, but the excess "may be paid in part or in whole only by further act of the Legislature." No punitive damages. The city may settle above the cap "within the limits of insurance coverage".
+- 768.28(8). VERIFIED: attorney fees capped at 25 percent.
+- 768.28(9)(a). VERIFIED: an officer cannot be held personally liable under state law unless he "acted in bad faith or with malicious purpose or in a manner exhibiting wanton and willful disregard of human rights, safety, or property."
+- Waldron v. Spicher, No. 18-14536 (11th Cir. Mar. 25, 2020), published, binding in Florida. VERIFIED. A deputy was accused of stopping bystanders from giving CPR. Held: outside custody, deliberate indifference or recklessness is not enough to show a clearly established due process violation. Acting "for the purpose of causing harm" is. Sent back to the trial court on that question.
+- The plaintiffs' proposed amended complaint (docket entry 67, attachment 1) is linked from the WLRN July 8, 2026 story: https://storage.courtlistener.com/recap/gov.uscourts.flsd.702922/gov.uscourts.flsd.702922.67.1.pdf. Blocked by the network settings: storage.courtlistener.com is not on the allowed list. Not read.
+- The plaintiffs' opposition to the motion to dismiss (filed Sept 24, 2026 per CBS12): no copy located. Docket entry number not known.
+
 Reasoning (ASSUMPTION, labeled):
 - The cap attaches to the state-law claims, not to the courthouse. Moving to federal court does not lift it. Only the federal 1983 claims escape it.
 - That is why the motion to dismiss matters: if the federal claims fall, what remains is the capped wrongful death claim against the city.

@@ -86,6 +86,7 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.federalregister.gov | baseline | yes | On the list before 2026-11-17 |
 | www.flasha.org | swap | yes | Found on the list 2026-12-07. Not requested by this thread. Purpose not known |
 | www.fldoe.org | baseline | yes | On the list before 2026-11-17 |
+| www.flsenate.gov | swap | yes | Florida statutes and bills. West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | www.forbesaac.com | baseline | yes | On the list before 2026-11-17 |
 | foxnews.com | swap | yes | Added by Frank 2026-11-17 |
 | www.foxnews.com | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
@@ -110,9 +111,11 @@ The master list for the "Default" cloud environment. Every site ever allowed sta
 | www.jpmorganchase.com | swap | yes | Tech outages problem. Added by Frank 2026-11-17. Refused shell download (403) |
 | www.l3harris.com | swap | yes | Tech outages problem. Added by Frank 2026-11-17 |
 | lampwflapp.com | baseline | yes | On the list before 2026-11-17 |
+| www.leg.state.fl.us | swap | yes | Florida statutes. West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | lingraphica.com | baseline | yes | On the list before 2026-11-17 |
 | www.lingraphica.com | baseline | yes | On the list before 2026-11-17 |
 | link.springer.com | baseline | yes | On the list before 2026-11-17 |
+| media.ca11.uscourts.gov | swap | yes | Eleventh Circuit opinions. West Palm Beach case. Added by Frank 2026-12-07. Opens |
 | minspeak.com | baseline | yes | On the list before 2026-11-17 |
 | www.mycoughdrop.com | baseline | yes | On the list before 2026-11-17 |
 | mycoughdrop.com | baseline | yes | On the list before 2026-11-17 |
@@ -218,3 +221,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-11-17: Frank added www.weather.gov, azure.status.microsoft, health.aws.amazon.com, uptimeinstitute.com and www.whitehouse.gov (entered twice). 154 entries, 151 unique. Confirmed by reading the settings. The approved clean-up is not done yet: www.lingraphica.com and the duplicates are still on the list.
 - 2026-11-18: Frank added www.sec.gov and www.php.net (entered twice). 157 entries, 153 unique. Confirmed by reading the settings. The approved clean-up is still not done.
 - 2026-12-07: Frank added www.wlrn.org, dockets.justia.com, www.courtlistener.com, www.wpbf.com, cbs12.com, www.wflx.com, www.wptv.com and www.palmbeachpost.com for the West Palm Beach case. Also found on the list and not requested by this thread: edudata.fldoe.org, nces.ed.gov, www.flasha.org. 169 entries, 164 unique. Confirmed by reading the settings. The approved clean-up is still not done.
+- 2026-12-07: Frank added www.leg.state.fl.us, www.flsenate.gov and media.ca11.uscourts.gov. Confirmed by download test (all three answered 200). Settings not re-read, so the counts in the header are from the earlier read plus three: 172 entries, 167 unique.
