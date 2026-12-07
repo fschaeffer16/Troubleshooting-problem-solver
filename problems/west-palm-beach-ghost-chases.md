@@ -653,6 +653,21 @@ Read at source this round:
 
 Limits: Gaillard (unpublished) says a policy violation does not remove discretionary function. Whether the plaintiffs contested discretionary authority in D.E. 86: not seen. Eleventh Circuit's fuller test for discretionary authority (Holloman v. Harland): not read. Jordan dissent in Hughes: scanned, not read in full.
 
+### Soakai summary for Frank, with one correction (2026-12-07)
+
+Frank, 2026-12-07: "I need a summary of Soakai with citations, how it survived supreme court and back to stay in federal court. Point out the clear similarities and how it is a strong argument for a precedent than Perez".
+
+Read again at source (slip opinion pages 2 to 18), VERIFIED:
+
+- Correction to the earlier note: footnote 1 (slip op. 6) says the Monell claim against the City of Oakland and the Bane Act claim were dismissed by the district court and "are not presently before us." The appeal kept the two officers in the case, not the city. Who funded the $17 million and why: reported as a city settlement; the mechanism is not checked.
+- D.C. No. 3:23-cv-00381-SK (N.D. Cal., Magistrate Judge Sallie Kim). Argued Nov. 20, 2024. Filed May 16, 2025. Graber, Friedland; Bumatay dissenting.
+- Defendants conceded the complaint plausibly pleaded purpose to harm the suspect (slip op. 10 to 11). Their "sole contention" was that the intent must be aimed at the bystander. Rejected.
+- Holding (slip op. 16 to 17): bystanders state a claim when officers chase "for the purpose of harming the fleeing suspect without a legitimate law enforcement objective."
+- Motion-stage test (slip op. 10): whether the officer intended "to induce lawlessness, to terrorize, to cause harm, to kill, to teach the suspect a lesson, or to get even."
+- Clearly established by Lewis plus two Ninth Circuit cases, Moreland and Onossian (slip op. 17). Those two do not exist in the Eleventh Circuit.
+- TAC check: D.E. 70 pleads "a purpose to cause harm unrelated to the legitimate object of arrest" for Danielovich, Etienne and Rekdahl, and "regardless of intent" for the others. The officers call this conclusory (D.E. 79).
+- Reporter citation for Soakai: not checked.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
