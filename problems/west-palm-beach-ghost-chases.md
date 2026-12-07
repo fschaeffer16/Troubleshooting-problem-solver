@@ -589,6 +589,8 @@ Frank: "So you have not found any federal cases that went forward and results in
 
 - Frank, 2026-12-07: "The off-duty one only counts if anyone chasing was off-duty". Agreed. Browder (off-duty sergeant, no chase) is not a factual match: the affidavit says all seven were "working the evening shift", and Danielovich, Etienne and Rekdahl admit acting within the course and scope of employment. Browder is dropped from the list of comparable cases. Same for Dean and Flores (on-duty officers speeding, no pursuit) and Rooney. Comparable set is now pursuits that hurt bystanders: Soakai, Checki, Perez, Helseth, Trigalet, Ellis, Sauers.
 
+- VERIFIED 2026-12-07 (Oaklandside, Aug. 13, 2026, and KTVU, both opened and read): Oakland agreed to pay $17 million to settle the Soakai family's suit. Paid to Lavinia Soakai, Daniel Fifita, Ina Lavalu and Samieuela Finau. Source of the figure: the family's law firm, Pointer and Buelna. Both outlets call it a police "ghost chase". KTVU: body camera video recorded an officer hoping the fleeing driver was dead; both officers got termination letters in 2023. This upgrades the earlier EXCERPT entry. It is a settlement, not a court award.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.

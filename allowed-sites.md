@@ -238,3 +238,4 @@ Test: one request to the home page of each of the 140 sites, from the session's 
 - 2026-12-07: Frank added the five sites requested. Tested: static.case.law opens; www.ca10.uscourts.gov opens (page not found for the old opinion); ca10.washburnlaw.edu and media.ca8.uscourts.gov fail on a certificate error; www2.ca3.uscourts.gov refuses (403). Rows not yet placed in the table.
 - 2026-12-07: the thread asked Frank to add cdn.ca9.uscourts.gov and www.supremecourt.gov (Soakai v. Abdelaziz and petition 25-427; West Palm Beach case). Both returned CONNECT 403.
 - 2026-12-07: Frank added cdn.ca9.uscourts.gov and www.supremecourt.gov. Both open. Rows not yet placed in the table.
+- 2026-12-07: Frank added oaklandside.org and www.ktvu.com (Soakai settlement). Both open. Rows not yet placed in the table.
