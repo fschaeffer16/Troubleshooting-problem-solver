@@ -21,3 +21,4 @@ Each entry carries: the problem in one line, its file in problems/, status, the 
 - 2026-12-07 later: Frank uploaded the proposed third amended complaint (Doc 67-1). Read and recorded. Still missing: the plaintiffs' opposition brief (Sept 24, 2026), the motion to dismiss, any ruling.
 - 2026-12-07 later: gap analysis of the complaint done against Florida statutes read at source. Nine gaps listed in the problem file. Waiting on Frank: what to do with them; opposition brief and motion still not in hand.
 - 2026-12-07 later: federal chase cases read (Hughes v. Locure 11th Cir. 2026, Sanders, Sauers, Flores, Browder, Dean, Owen). Key finding: in the Eleventh Circuit only "purpose to cause harm" gets past qualified immunity for the officers. Waiting on Frank for next step.
+- 2026-12-07 later: city oversight law read (Bryan County, Connick, Pembaur, Praprotnik, Heller, Salvato, Underwood, Johnson v. Atlanta, Rule 407). Recorded. Waiting on Frank for next step.

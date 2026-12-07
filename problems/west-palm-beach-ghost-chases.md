@@ -246,6 +246,45 @@ What this means (ASSUMPTION, reasoning):
 - The other circuits' cases help in two ways: to persuade, and to show the split that might interest the Supreme Court. Hughes says a consensus elsewhere does not by itself make the law clearly established here.
 - On conspiracy: a cover-up after the deaths did not cause them, but it is evidence of state of mind, and an agreement to run the chase covertly (no radio, no cameras, false tags) existed before the crash. That part of the agreement did come before the deaths. Whether the intracorporate conspiracy bar applies in the Eleventh Circuit to conduct charged as crimes: not checked.
 
+## City liability for lack of oversight (round eight, 2026-12-07)
+
+Frank, 2026-12-07: "The city may be a different target but their lack of oversight on that department, particularly these officers has to also be addressed here. You cannot have law enforcement allowed to just run wild with no consequences, especially individuals or a unit that has a history of complaints... Plus they fired all the officers and filed criminal charges. That in and of itself is acknowledgement of their lack of oversight. Find it"
+
+Read at source. VERIFIED.
+
+Supreme Court:
+- Board of Commissioners of Bryan County v. Brown, 520 U.S. 397 (1997). The plaintiff must show the city "was the 'moving force' behind the injury", with "the requisite degree of culpability" and "a direct causal link". A single bad hiring decision was not enough: needs "conscious disregard for a high risk" of the specific violation.
+- Connick v. Thompson, 563 U.S. 51 (2011). Deliberate indifference means policymakers "disregarded the 'known or obvious consequence'". "A pattern of similar constitutional violations ... is 'ordinarily necessary'". Dissimilar earlier incidents did not give notice.
+- Pembaur v. Cincinnati, 475 U.S. 469 (1986). A city can be liable "for a single decision by municipal policymakers".
+- City of St. Louis v. Praprotnik, 485 U.S. 112 (1988). Liability runs through officials with "final policymaking authority", which is a question of state and local law.
+- City of Los Angeles v. Heller, 475 U.S. 796 (1986). If the officer "inflicted no constitutional injury", the city "cannot be liable".
+- City of Canton v. Harris (read earlier): failure to train or supervise counts when it "amounts to deliberate indifference".
+- Owen v. City of Independence (read earlier): the city has no qualified immunity.
+
+Eleventh Circuit:
+- Salvato v. Miley, No. 14-12112 (11th Cir. June 25, 2015), published. A "persistent failure to take disciplinary action against officers can give rise to the inference that a municipality has ratified conduct". But failing to investigate "a single incident" is not ratification.
+- Underwood v. City of Bessemer, No. 19-13992 (11th Cir. Sept. 2, 2021), published. City won: the plaintiff showed no "other past incidents" and no "other occasions of flawed investigations where the City ... failed to take disciplinary action".
+- Johnson v. City of Atlanta, No. 22-11359 (11th Cir. July 12, 2024), published. The complaint said the officer had a "history" of citizen complaints and the city failed to discipline. Dismissed as "threadbare": no facts showing a custom that caused the violation.
+- Flores v. City of South Bend (7th Cir. 2021, read earlier, not binding): failure-to-train claim over reckless police driving survived on the pleadings.
+
+Evidence rule:
+- Federal Rule of Evidence 407, read at govinfo. "When measures are taken that would have made an earlier injury or harm less likely to occur, evidence of the subsequent measures is not admissible to prove: negligence; culpable conduct". It may come in "for another purpose, such as impeachment". The committee note: the rule "rejects the suggested inference that fault is admitted."
+
+Checked against the complaint:
+- The oversight claim is already there: Counts X, XVIII, XIX (federal) and XX to XXII (state) for each estate, and paragraphs 64 to 109.
+- It is specific, unlike Johnson v. Atlanta: named audits, dates, a declined recommendation, sustained violations by named officers, a settlement approved by the City Council.
+
+Corrections to Frank's points:
+- The criminal charges were filed by the State Attorney for the 15th Judicial Circuit, not by the city (WPBF, State Attorney statement, read). They are not a city act.
+- The firings came after the crash. Rule 407 is the usual bar to using a later fix as proof of fault. Whether the Eleventh Circuit applies Rule 407 to firing officers in a civil rights case: not checked.
+- Firing also cuts against a ratification theory. Salvato ties ratification to a persistent failure to discipline. A city that fires the officers will say it did not approve the conduct.
+
+What does carry Frank's point (ASSUMPTION, reasoning):
+- The record before the crash, not the firing after it. Etienne kept in GHOST after the 2021 four-death chase with no discipline. Rekdahl kept in GHOST after a pursuit violation sustained seven weeks earlier. The 2021 audit recommendation the city declined. The unmonitored radio channel. No unit policies.
+- The record right after the crash but before charges: Danielovich's favorable evaluation three weeks later. Eleven months of paid leave.
+- The internal affairs findings of June 23, 2025 are the city's own statements that policy was broken. Whether they come in as admissions or are kept out under Rule 407: not checked.
+- Weak points the city will press: Connick wants earlier similar constitutional violations, and most of the prior chases are pleaded as policy violations, not court findings of constitutional violations. Bryan County wants a tight causal link. Heller means the city claim still needs a constitutional violation by the officers, which brings back the purpose-to-harm question, though not qualified immunity.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
