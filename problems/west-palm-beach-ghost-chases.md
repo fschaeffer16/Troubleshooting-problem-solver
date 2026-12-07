@@ -631,6 +631,28 @@ Saved as problems/evidence/california-vehicle-code-17004-7.pdf (State of Califor
 - Use for the West Palm Beach oversight point: this is one state's written list of what a pursuit policy must hold. It is California law, not Florida law, so it is a benchmark only.
 - Still not read: Government Code 815 and 818, Vehicle Code 17001 and 17004 at source. Cap question still open.
 
+### Round twenty-one: other ways past the officers' immunity (2026-12-07)
+
+Frank, 2026-12-07: "Lewis is the only case you think can challenge the immunity argument? Nothing else?"
+
+Read at source this round:
+
+- Hughes v. Locure, No. 23-10954 (11th Cir. Jan. 29, 2026, published, 2 to 1; Brasher, W. Pryor; Jordan dissenting in part). Saved in evidence/cases. VERIFIED (pages 7 to 11 read; rest scanned):
+  - Burden first on the officer, who "must show that he was acting within the scope of his discretionary authority when he committed the challenged acts." If not, he "is not entitled to qualified immunity".
+  - The plaintiff did not argue the point on appeal: "she has abandoned this argument." "The district court noted that, despite its assessment, there may be good reason to think that Locure was not acting within his discretionary authority."
+  - The court assumed "without deciding" that the conduct shocks the conscience, then granted immunity.
+  - Three ways to show clearly established law: "(1) by pointing to a materially similar decision of the Supreme Court, of this Court, or of the supreme court of the state in which the case arose; (2) by establishing that a broader, clearly established principle should control the novel facts of the case; or (3) ... conduct which so obviously violates the constitution that prior case law is unnecessary." (quoting Powell v. Snook)
+  - Way 3 failed because Cannon v. Taylor (1986) and Rooney v. Watson (1996) cast doubt. "if a plaintiff cannot show that the law at issue was clearly established under the first ... method, that usually means qualified immunity is appropriate."
+  - The plaintiff argued only way 3, not ways 1 or 2.
+  - Supreme Court No. 25-1242: "Petition DENIED" Oct. 5, 2026 (docket JSON read).
+- Hope v. Pelzer, 536 U.S. 730, 741 (2002). VERIFIED: "officials can still be on notice that their conduct violates established law even in novel factual circumstances"; the Court "expressly rejected a requirement that previous cases be 'fundamentally similar.'"
+- Taylor v. Riojas (2020, per curiam). VERIFIED: "Confronted with the particularly egregious facts of this case, any reasonable officer should have realized" the conduct was unconstitutional. Immunity reversed with no matching case.
+- Bonner v. City of Prichard, 661 F.2d 1206 (11th Cir. 1981). VERIFIED: the Eleventh Circuit adopted as binding the decisions of the Fifth Circuit "as that court existed on September 30, 1981". Checki (1986) is after that date, so not binding. No search yet for a pre-October 1981 Fifth Circuit police-vehicle case.
+- Officers' motion, D.E. 79: gives discretionary authority two sentences ("there should not be any reasonable dispute") and in footnote 4 notes Hughes reached immunity only because the plaintiff abandoned the point.
+- D.E. 104 (Perez 2016) quotes the test: "objective circumstances which would compel the conclusion that his actions were undertaken pursuant to the performance of his duties and within the scope of his authority" (Courson v. McMillian).
+
+Limits: Gaillard (unpublished) says a policy violation does not remove discretionary function. Whether the plaintiffs contested discretionary authority in D.E. 86: not seen. Eleventh Circuit's fuller test for discretionary authority (Holloman v. Harland): not read. Jordan dissent in Hughes: scanned, not read in full.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
