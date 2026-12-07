@@ -216,6 +216,36 @@ Round six, 2026-12-07, after Frank added library.law.fsu.edu (opens with plain c
 Frank, 2026-12-07: "It is a federal case. Why does everything cited have to be JUST from the state of Florida"
 Answer given: it does not. The suit has two kinds of claims. The 30 federal counts run on federal law: Supreme Court cases bind, Eleventh Circuit cases bind, other circuits can persuade. The 14 Florida counts run on Florida law even in federal court. Waldron v. Spicher (read) says a right can be "clearly established" by the Supreme Court, the Eleventh Circuit, or the Florida Supreme Court.
 
+## Federal chase cases (round seven, 2026-12-07)
+
+Frank, 2026-12-07: "Yes, go after the federal chase cases. And I still argue that not apprehending the suspect was conspiracy to evade responsibility and if the argument is as you say that a conspiracy after the fact did not cause the deaths, it also shows an effort to evade responsibility for a chase that cause the deaths that resulted in the suspect being available to be apprehended and he was not."
+
+All read at source (www.govinfo.gov or media.ca11.uscourts.gov). VERIFIED.
+
+Eleventh Circuit (binding on this judge):
+- Hughes v. Locure, No. 23-10954 (11th Cir. Jan. 29, 2026), published. A deputy drove drunk at about 70 in a 25 zone with no lights, hit a car, and "fled the scene, leaving Moss to die." The complaint pleaded deliberate indifference. Held: qualified immunity. The court assumed the conduct shocks the conscience but said the right was not clearly established, citing Cannon v. Taylor (1986) ("negligent, or even grossly negligent" police driving gives "no section 1983 cause of action") and Rooney v. Watson (1996). It refused to follow Browder from the Tenth Circuit. "Hughes's recourse lies in state tort law, not constitutional doctrine." Judge Jordan dissented and would have followed Browder. https://media.ca11.uscourts.gov/opinions/pub/files/202310954.pdf
+- Waldron v. Spicher (2020), published, read earlier. Recklessness is not enough outside custody, but acting "for the purpose of causing harm" is a clearly established violation.
+- Sanders v. City of Union Springs, No. 05-17037 (11th Cir. Nov. 15, 2006), unpublished. Chase ended in the death of a two-year-old passenger in the fleeing car. Affirmed for the officer: no proof of intent to cause harm. https://media.ca11.uscourts.gov/opinions/unpub/files/200517037.pdf
+- Cannon v. Taylor and Rooney v. Watson themselves: not read. Too old for the sites that open. Known only through the quotes in Hughes.
+
+Other circuits (not binding, can persuade):
+- Sauers v. Borough of Nesquehoning, No. 17-1591 (3d Cir. Oct. 2, 2018). Officer chased a driver over a summary traffic offense at over 100 mph after radioing ahead, lost control, killed a bystander. Held: where the officer "had at least some time to deliberate", the test is "conscious disregard of a great risk of serious harm", and this met it: "there was no emergency arising from a simple traffic violation." But qualified immunity for 2014 conduct.
+- Flores v. City of South Bend, No. 20-1603 (7th Cir. May 12, 2021). Officer drove up to 98 mph to a routine traffic stop he was not asked to join and killed a bystander. Claim against the officer and the failure-to-train claim against the city both survived. Officers "inserting themselves into a situation that is already under control ... cannot reasonably expect to engage in the same conduct considered acceptable in the heat of an emergency."
+- Browder v. City of Albuquerque, No. 14-2048 (10th Cir. June 2, 2015), Gorsuch. Off-duty sergeant used lights to speed home, killed a bystander. Claim survived. Lewis's intent rule is for officers responding to emergencies, not where "the officer isn't pursuing any emergency or any official business at all." Notes state law that does not shield an officer from "reckless disregard for the safety of others."
+- Dean v. McKinney, No. 19-1383 (4th Cir. Oct. 2, 2020). Deputy kept speeding after the emergency call was cancelled, lights off, 83 mph at impact. No qualified immunity.
+- Ellis v. Ogden City (10th Cir. 2009), read earlier. True chase of a suspect, bystander killed, dismissed for no intent to harm.
+
+Supreme Court:
+- Owen v. City of Independence, 445 U.S. 622 (1980). "A municipality has no immunity from liability under § 1983 flowing from its constitutional violations and may not assert the good faith of its officers as a defense."
+
+What this means (ASSUMPTION, reasoning):
+- In the Eleventh Circuit, recklessness or deliberate indifference in police driving will not beat qualified immunity. Hughes settles that for now. The complaint's alternative theory (paragraph 138) is therefore weak against the officers.
+- The only route past qualified immunity for the officers is "purpose to cause harm" (Lewis, Waldron). So the federal case against the officers turns on whether the pleaded facts make that purpose plausible.
+- Frank's argument is the evidence for that purpose: seven officers chase a man 13 miles, he crashes and runs, and none of them goes after him. That is hard to square with a chase "aimed at apprehending a suspected offender". Add the unregistered tags, the tag swap, the dark cameras, the silent radio, and Copeland's statement that the pickup tried to hit him. The complaint uses the non-apprehension fact for purpose (paragraph 136) but not in the conspiracy counts.
+- The claims against the city do not face qualified immunity (Owen). They need an underlying violation plus a custom or deliberate indifference. The 2021 audit and the discipline histories go to that.
+- The other circuits' cases help in two ways: to persuade, and to show the split that might interest the Supreme Court. Hughes says a consensus elsewhere does not by itself make the law clearly established here.
+- On conspiracy: a cover-up after the deaths did not cause them, but it is evidence of state of mind, and an agreement to run the chase covertly (no radio, no cameras, false tags) existed before the crash. That part of the agreement did come before the deaths. Whether the intracorporate conspiracy bar applies in the Eleventh Circuit to conduct charged as crimes: not checked.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
