@@ -547,6 +547,15 @@ The officers' three stories (VERIFIED each at its source; the comparison is ASSU
 3. Internal affairs, as reported by WLRN (Jan. 2026): patrol officer Christian Maroto "knew that GHOST officers wanted to interview the driver about a shooting from the spring"; he did not pursue because he had "no reason to". Not in the complaint or either motion (grep).
 Limits: Rule 8(d)(3) allows inconsistent defenses; the answers respond to a superseded complaint; a denial is not an admission; the interview account is news reporting of an IA file not seen. Use: purpose is a disputed fact, which a motion to dismiss cannot resolve; and an interview is not an arrest (Lewis: "legitimate object of arrest"; Helseth: "aimed at apprehending a suspected offender"). No case found holding that a chase to question someone falls outside Lewis. Earlier "risky" rating of the interview point stands in part: officers can say the traffic stop gave grounds.
 
+## Frank's two points on Maroto and "the driver" (2026-12-07)
+
+Frank: "Isn't the chase in dispute also because Maroto did not chase? Also, how can he claim they wanted to interview a driver about a shooting from the spring and then they say the were chasing a car not a \"driver?\""
+
+- Correction recorded: "the officers knew the car, not the driver" was this thread's inference from WPTV, not a statement by the officers. No officer statement on who they thought was driving has been seen.
+- VERIFIED (WLRN, from the IA report): the stop was Maroto's, for tinted windows; he did not pursue, "no reason to". VERIFIED (affidavit, complaint 29): the seven "elected to pursue Neoni Copeland after he failed to stop". ASSUMPTION: the stop the motion relies on was not the seven officers' stop; the officer whose stop it was let the car go. NOT CHECKED: whether any of the seven tried a stop of their own.
+- VERIFIED (WPTV): the man tied to the spring shooting was David Varela, who drove the same Kia on April 9, 2024 and had five warrants on July 30, 2024. Copeland was driving on July 30. ASSUMPTION: "interview the driver about a shooting from the spring" fits Varela, not Copeland. Two readings. (a) They thought Varela was driving: then they were after a man with warrants, which is a lawful arrest purpose and helps the officers, but it conflicts with "interview", with no radio call, and with no attempt to catch him after the crash. (b) They did not know who was driving: then they chased an unidentified person at up to 119 mph to ask questions.
+- Needed to settle it: IA 24-005 and the arrest affidavits.
+
 ## Conflicts and gaps to settle at source
 
 - The federal judge: WLRN says Cannon (July 2026), CBS12 says Kuntz (December 2026). A reassignment would explain it. Not checked. Needs the docket.
