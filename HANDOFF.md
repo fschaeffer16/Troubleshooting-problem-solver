@@ -1,2 +1,2 @@
 
-- 2026-12-07 CORRECTION: the plaintiffs already cited Soakai and Sauers (see D.E. 64 at 5). Page one of the lawyer PDF is wrong on that point and must not be sent until revised. D.E. 86 and the response to the city are still needed.
+- 2026-12-09: New problem 3, inflation above 2 percent. Frank's theory: loose PPP money into housing, plus supply-chain price rises that never reversed. First pass: PPP looseness and PPP-to-housing are supported for 2020 to 2021 (peer-reviewed); the current overshoot is mostly a 2026 energy shock (Iran war); "prices never came down" explains affordability, not the inflation rate. Most data sites are blocked; see the problem file.

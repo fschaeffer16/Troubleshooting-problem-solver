@@ -1,2 +1,2 @@
 
-- 2026-12-07: West Palm Beach case: lawyer PDF page one needs revision (Soakai already cited). Waiting on Frank for go-ahead and for D.E. 86.
+- 2026-12-09: Problem 3 opened: why inflation stays above 2 percent (problems/inflation-above-two-percent.md). Status: researching. First-pass test of Frank's theory done. Next step: thread, component data. Waiting on: Frank to allow bls.gov, fred.stlouisfed.org, www.federalreserve.gov, www.sba.gov.
