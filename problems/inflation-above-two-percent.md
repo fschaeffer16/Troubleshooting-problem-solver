@@ -115,6 +115,22 @@ Unemployment 3.5 (Sep 2019), 4.2 (Sep 2026). 30-year mortgage 3.49 to 3.73 in Se
 
 Reading: in 2019 shelter ran at 3.5 and the total was still 1.7, because energy was falling and goods were flat. Shelter at 3.2 today is not what holds the total up.
 
+### Recovered or not: pay against prices since September 2019 (2026-12-09)
+
+Frank: "still think we fully recovered?" The thread had not said that; Frank's own opening said the stock and labor markets "have stabilized". Tested with FRED series (VERIFIED): CES0500000003, AHETPI, MEHOINUSA672N, LES1252881600Q, MSPUS, A229RX0, PSAVERT.
+
+- Average hourly earnings, all private workers: $28.16 (Sep 2019) to Sep 2026, up 34.5 percent. Prices up 31.1. After prices: up 2.6 percent in seven years. Latest reading $38.10 (Nov 2026).
+- Production and nonsupervisory workers: up 37.8 percent; after prices up 5.1.
+- Real median household income: $85,320 (2019), $84,730 (2023), $85,210 (2024), $87,460 (2025). Up 2.5 percent over six years.
+- Real median weekly earnings: 360 (2019 Q3), 370 (2026 Q3), in 1982-84 dollars.
+- Real disposable income per person: $47,438 (Sep 2019), $53,790 (Oct 2026). Up 13 percent. This is an average, so high earners pull it up.
+- Personal saving rate: 7.0 (Sep 2019), 4.1 (Oct 2026).
+- Median home sale price: $318,400 (2019 Q3), $393,300 (2026 Q3), up 24 percent. (Case-Shiller, which tracks the same homes over time, is up 59.)
+- Monthly principal and interest on the median-priced home, 20 percent down, 30 years: $1,158 at 3.6 percent (2019 Q3) against $2,138 at 7.21 percent (2026 Q3 price, Dec. 3 rate). Up 85 percent. ASSUMPTION: the 20 percent down payment and the pairing of that price with that rate.
+- Against pay up 34.5: rent up 34.9 (even), food up 35.4 (even), gasoline up 65.0 (behind), the home payment up 85 (far behind).
+
+Reading: recovered on jobs, stock prices and average pay against average prices. Not recovered on buying a home, on gasoline, or on savings.
+
 ## Causes considered, ranked by evidence (first pass)
 
 1. 2026 energy shock from the Iran war. Proven as the largest single driver of the current overshoot (CNN verified; BLS figures excerpt).
