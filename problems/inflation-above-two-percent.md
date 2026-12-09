@@ -92,6 +92,29 @@ What this changes:
 - The price level is about 30 percent above January 2020 and has not come back. Frank is right about that. It is an affordability fact, not a reason the rate is above 2.
 - Still not checked: CPI weights (BLS refuses automated visits), SBA OIG report at source, Florida rental stock, the cause of the 2025 rise in core (tariffs not tested).
 
+### September 2019 baseline (2026-12-09)
+
+Frank: "What were all these numbers in Sept 2019?" VERIFIED, computed from the same FRED series.
+
+| | 12 months to Sep 2019 | 12 months to Sep 2026 | Price level, Sep 2026 against Sep 2019 |
+|---|---|---|---|
+| All items | 1.7 | 3.7 | +31.1 |
+| Without food and energy | 2.3 | 2.6 | +28.2 |
+| Shelter | 3.5 | 3.2 | +34.8 |
+| Rent | 3.8 | 2.8 | +34.9 |
+| Owners' equivalent rent | 3.4 | 3.3 | +35.8 |
+| Food | 1.8 | 2.5 | +35.4 |
+| Energy | -4.9 | 20.4 | +58.6 |
+| Gasoline | -8.8 | 34.2 | +65.0 |
+| Apparel | -0.3 | 3.4 | +9.7 |
+| Home prices (Case-Shiller) | 3.2 | 2.1 | +58.8 |
+| PCE | 1.3 | 3.7 | +27.5 |
+| Core PCE | 1.6 | 3.1 | +26.0 |
+
+Unemployment 3.5 (Sep 2019), 4.2 (Sep 2026). 30-year mortgage 3.49 to 3.73 in Sep 2019. S&P 500 2,976.74 on Sep. 30, 2019.
+
+Reading: in 2019 shelter ran at 3.5 and the total was still 1.7, because energy was falling and goods were flat. Shelter at 3.2 today is not what holds the total up.
+
 ## Causes considered, ranked by evidence (first pass)
 
 1. 2026 energy shock from the Iran war. Proven as the largest single driver of the current overshoot (CNN verified; BLS figures excerpt).
