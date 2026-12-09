@@ -1,2 +1,2 @@
 
-- 2026-12-09: Frank asked to test an inflation theory. Opened problem file. Verified at source: 85 FR 20811 (PPP lender reliance), three journal abstracts via OpenAlex, CNN Oct. 14, 2026 CPI story. Excerpt only: BLS component figures, Fed decisions, SBA OIG estimate, supply chain index, investor shares. Not checked: unemployment, PCE, rent growth, CPI weights, Florida rental stock.
+- 2026-12-09 (round two): FRED series downloaded and 12-month changes computed; Fed Dec. 9 statement read at source. BLS site refuses automated visits; SBA OIG report still not read; Census query failed.

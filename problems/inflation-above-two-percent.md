@@ -58,6 +58,40 @@ Access: bls.gov, fred.stlouisfed.org, bea.gov, federalreserve.gov, newyorkfed.or
 
 - Reasoning, not a source: inflation is the rate of change in prices over 12 months. A price that jumped in 2021 and then stayed flat adds nothing to inflation in 2026. So "prices never came back down" explains the affordability squeeze but cannot by itself keep the rate above 2. For that, prices have to keep rising.
 
+## Round two, 2026-12-09, after Frank added four sites
+
+Access: fred.stlouisfed.org open (CSV downloads). www.federalreserve.gov open. www.bls.gov answers 403 to automated visits (site refusal, not the network). www.sba.gov redirects the report page to legacy.sba.gov (blocked) and the direct PDF link returns 404. api.census.gov returned an empty reply to an ACS query; Florida rental counts not obtained.
+
+VERIFIED, computed from FRED series (BLS, BEA and S&P data; series CPIAUCSL, CPILFESL, CUSR0000SAH1, CUSR0000SEHA, CUSR0000SEHC, CPIUFDSL, CPIENGSL, CUSR0000SETB01, CPIAPPSL, PCEPI, PCEPILFE, CSUSHPISA, UNRATE, MORTGAGE30US, SP500):
+
+12-month change, percent:
+
+| | Jun 2022 | Sep 2023 | Sep 2024 | Sep 2025 | Sep 2026 |
+|---|---|---|---|---|---|
+| All items | 9.0 | 3.7 | 2.4 | 3.0 | 3.7 |
+| Core (no food or energy) | 5.9 | 4.1 | 3.3 | 3.0 | 2.6 |
+| Shelter | 5.6 | 7.1 | 4.8 | 3.6 | 3.2 |
+| Rent | 5.8 | 7.4 | 4.8 | 3.4 | 2.8 |
+| Food | 10.4 | 3.7 | 2.3 | 3.1 | 2.5 |
+| Energy | 41.5 | -0.5 | -6.8 | 2.9 | 20.4 |
+| Gasoline | 59.8 | 3.1 | -15.2 | -0.5 | 34.2 |
+| Apparel | 5.0 | 2.2 | 1.7 | -0.1 | 3.4 |
+| Home prices (Case-Shiller) | 17.9 | 4.1 | 3.9 | 1.3 | 2.1 |
+
+- Before Covid (12 months to Dec 2019): all items 2.3, core 2.3, shelter 3.2, rent 3.7, food 1.8.
+- Price level, latest against January 2020: all items +30.2, shelter +33.9, rent +33.7, food +34.8, gasoline +57.0, apparel +11.8, home prices +55.7.
+- October 2025 is missing from the CPI series, so no 12-month CPI figure for October 2026. Gasoline to October 2026: +37.4.
+- PCE price index, 12 months to October 2026: 3.8. Core PCE: 3.3. (The Fed's target is stated on PCE.)
+- Unemployment: 4.0 in November 2026; 4.0 to 4.2 since June. S&P 500: 7,257.08 on Dec. 8, 2026. 30-year mortgage: 7.21 on Dec. 3, 2026, against 2.65 on Jan. 7, 2021.
+- VERIFIED (Federal Reserve statement, Dec. 9, 2026, read at source): raised the range "by 1/4 percentage point to 4 to 4-1/4 percent", 12-0. "Economic activity is expanding at a strong pace." "the unemployment rate has changed little. Inflation remains elevated."
+
+What this changes:
+- Shelter is back to its pre-Covid pace (3.2 now, 3.2 in 2019). It was the main item above normal in 2023 to 2025. Frank's housing point holds for those years, not for late 2026.
+- Inflation was above 2 before the 2026 energy shock: 2.4 in Sep 2024 and 3.0 in Sep 2025, with energy flat or falling. So energy is not the whole story.
+- Underlying inflation without energy is still above 2: core CPI 2.6, core PCE 3.3.
+- The price level is about 30 percent above January 2020 and has not come back. Frank is right about that. It is an affordability fact, not a reason the rate is above 2.
+- Still not checked: CPI weights (BLS refuses automated visits), SBA OIG report at source, Florida rental stock, the cause of the 2025 rise in core (tariffs not tested).
+
 ## Causes considered, ranked by evidence (first pass)
 
 1. 2026 energy shock from the Iran war. Proven as the largest single driver of the current overshoot (CNN verified; BLS figures excerpt).
